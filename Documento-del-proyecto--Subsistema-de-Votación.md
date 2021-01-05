@@ -126,18 +126,25 @@ Con todo esto, si el código pasa las comprobaciones pertinentes, al hacer un co
 ### Proceso definido para las entregas
 
 Para realizar una entrega se deberá seguir un proceso específico con el objetivo de asegurar que los entregables son totalmente funcionales, completos y de buena calidad.
+
 En primer lugar, para el código fuente, se deberá hacer una rama de release a partir de develop, como se especifica en el punto 8.1, en la que todos los miembros del equipo deberán hacer una comprobación exhaustiva de que todo funciona correctamente. En el caso de que se encuentren fallos se usarán ramas de fix para darles solución. Una vez que el equipo decida que no hay fallos, se hará una pull request a master y se asociará una tag al commit en el que se realiza la unión de la rama de release a master.
+
 Además, al tratarse nuestro proyecto de la modalidad de integración de 4 o más equipos, debemos integrar nuestro código con el del resto de equipos. Al estar usando una organización con un repositorio para cada equipo y un repositorio general, una vez hecha la liberación en nuestro repositorio, se deberá subir dicha versión al repositorio general. Una vez hecho, habrá que comprobar si la integración funciona correctamente. En caso positivo no habrá que hacer nada más. En caso negativo se comunicará al resto de equipos y se corregirán los fallos que ocurran usando ramas de fix y cooperando con los miembros del equipo con el que falla la integración.
+
 Por otro lado, además del código, los miembros del equipo deberán también repasar la documentación de nuestro subsistema del proyecto, alojada en la wiki de nuestro repositorio. Se realizará una reunión en la que previamente todos los miembros se hayan leído la documentación y hayan anotado los defectos que vean para ponerlos en común y darles solución por consenso.
+
 Una vez comprobado todo lo anterior, los entregables estarán listos para la entrega. Esta se tendrá que realizar de acuerdo al procedimiento que el profesorado nos comunique a través de la wiki de la asignatura.
  
 ### Política de nombrado e identificación de los entregables
 
 Para la política de nombrado e identificación de los entregables usaremos un versionado semántico, es decir, que el nombre de la versión nos aporta información del nivel de desarrollo del software.
+
 La nomenclatura será X.Y.Z, donde:
+
 * X se denomina “mayor” e indica un gran incremento o mejoras en el software. Además, cuando se incrementa, la Y y la Z se resetean a cero.
 * Y es el llamado “menor” y se incrementa cuando se realiza un pequeño cambio en el software, reseteando el valor de Z.
 * Z se llama “parche” y se incrementa cuando se corrigen bugs.
+
 Esta política de nombrado se aplicará a las ramas de release que se creen desde develop siguiendo el formato release/X.Y.Z. También se usará cuando dichas ramas se lleven a master, creando una tag en GitHub con el nombre v.X.Y.Z asociada al commit en el que se une la rama release a master.
 
 ## **Ejercicios de propuestas de cambio**
