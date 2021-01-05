@@ -100,7 +100,45 @@ Rellenar
 Rellenar
 
 ## **Gestión de liberaciones, despliegue y entregas**
-Rellenar
+
+Estos procesos se definen con el objetivo de que tengamos una guía concreta que seguir en el momento que nos sea necesario, en la que se contemplan todos los aspectos oportunos y nos permita obtener el mejor rendimiento y la mejor calidad posible.
+
+### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+
+Por un lado, para las liberaciones hemos definido un proceso basado en las experiencias previas que hemos tenido con otras asignaturas y adaptándolas a este proyecto en concreto, de forma que consigamos un proceso útil y sencillo. 
+
+Dicho proceso usa, en primer lugar, las ramas de release de GitFlow. Esto significa, que una vez que se han hecho los incrementos previstos en sus respectivas ramas de feature con sus pruebas asociadas y se traslada a la rama develop usando las pull requests, se crea a partir de esta última rama otra de release. En dicha rama de release (que se nombrará como se indica en el punto 8.4) todos los miembros del equipo se encargarán de hacer comprobaciones al software para asegurar que, tanto los incrementos añadidos como las funcionalidades previas funcionan correctamente y no se introducen fallos a la fase de producción.
+
+Una vez dado el visto bueno por todo los miembros del equipo, se hace una pull request de la rama de release a master, donde se encuentra el código en producción, y se acepta, mergeando la rama de release a master.  Además, se asociará a dicho commit en master una tag de GitHub, cuya nomenclatura se explica en el punto 8.4 con el versionado.
+
+Por otro lado, en cuanto a la licencia del software, nuestro repositorio es un fork del repositorio de la organización de EGCETSII, y dicho repositorio es a su vez es un fork del repositorio de Wadobo. Este último repositorio, el original, incluía el código de Decide con una licencia GNU Affero General Public License 3.0 (AGPL-3.0). Esta licencia es de tipo copyleft y especifica que cualquier continuación del código que esté bajo dicha licencia debe mantenerla. Por tanto, debemos elegir como licencia del software la AGPL-3.0.
+
+### Proceso definido para el despliegue
+ 
+En cuanto al proceso de despliegue, forma parte de nuestra pipeline de integración continua. El código que queremos que se despliegue es el que se encuentra en producción, por tanto, el que está en la rama master. 
+De esta forma, cuando se hace un commit a la rama master, se arranca un build en Travis gracias a la configuración especificada en el archivo travis.yml (mirar punto 7) que hará lo siguiente:
+* Ejecutar los tests y ver la salida: en el caso de que haya fallos, la build fallará y los integrantes serán comunicados por correo electrónico.
+* Llamar a Codacy y comprobar que la cobertura del código.
+* Una vez que se han ejecutado los dos pasos anteriores satisfactoriamente, se llama a la herramienta que usamos para el despliegue: Heroku. Para comunicarnos con Heroku sin comprometer nuestra clave de despliegue, la encriptamos usando Travis CLI y un token de nuestro repositorio con scope a repo. Además, se incluye el fichero Procfile, en el que se definen los procesos de release (hace las migraciones, preparando el repositorio para el despliegue) y web (lanza Decide). Además, se modificaron los ficheros requirements.txt y settings.py. Como consecuencia, tenemos que crear un fichero de local_settings para que funcione con travis, y dentro de la fase de script  del travis.yml, copiarlo para que funcione el build.
+ 
+Con todo esto, si el código pasa las comprobaciones pertinentes, al hacer un commit  en master, se desplegará automáticamente dicha versión en nuestro despliegue de Heroku.
+
+### Proceso definido para las entregas
+
+Para realizar una entrega se deberá seguir un proceso específico con el objetivo de asegurar que los entregables son totalmente funcionales, completos y de buena calidad.
+En primer lugar, para el código fuente, se deberá hacer una rama de release a partir de develop, como se especifica en el punto 8.1, en la que todos los miembros del equipo deberán hacer una comprobación exhaustiva de que todo funciona correctamente. En el caso de que se encuentren fallos se usarán ramas de fix para darles solución. Una vez que el equipo decida que no hay fallos, se hará una pull request a master y se asociará una tag al commit en el que se realiza la unión de la rama de release a master.
+Además, al tratarse nuestro proyecto de la modalidad de integración de 4 o más equipos, debemos integrar nuestro código con el del resto de equipos. Al estar usando una organización con un repositorio para cada equipo y un repositorio general, una vez hecha la liberación en nuestro repositorio, se deberá subir dicha versión al repositorio general. Una vez hecho, habrá que comprobar si la integración funciona correctamente. En caso positivo no habrá que hacer nada más. En caso negativo se comunicará al resto de equipos y se corregirán los fallos que ocurran usando ramas de fix y cooperando con los miembros del equipo con el que falla la integración.
+Por otro lado, además del código, los miembros del equipo deberán también repasar la documentación de nuestro subsistema del proyecto, alojada en la wiki de nuestro repositorio. Se realizará una reunión en la que previamente todos los miembros se hayan leído la documentación y hayan anotado los defectos que vean para ponerlos en común y darles solución por consenso.
+Una vez comprobado todo lo anterior, los entregables estarán listos para la entrega. Esta se tendrá que realizar de acuerdo al procedimiento que el profesorado nos comunique a través de la wiki de la asignatura.
+ 
+### Política de nombrado e identificación de los entregables
+
+Para la política de nombrado e identificación de los entregables usaremos un versionado semántico, es decir, que el nombre de la versión nos aporta información del nivel de desarrollo del software.
+La nomenclatura será X.Y.Z, donde:
+* X se denomina “mayor” e indica un gran incremento o mejoras en el software. Además, cuando se incrementa, la Y y la Z se resetean a cero.
+* Y es el llamado “menor” y se incrementa cuando se realiza un pequeño cambio en el software, reseteando el valor de Z.
+* Z se llama “parche” y se incrementa cuando se corrigen bugs.
+Esta política de nombrado se aplicará a las ramas de release que se creen desde develop siguiendo el formato release/X.Y.Z. También se usará cuando dichas ramas se lleven a master, creando una tag en GitHub con el nombre v.X.Y.Z asociada al commit en el que se une la rama release a master.
 
 ## **Ejercicios de propuestas de cambio**
 Rellenar
