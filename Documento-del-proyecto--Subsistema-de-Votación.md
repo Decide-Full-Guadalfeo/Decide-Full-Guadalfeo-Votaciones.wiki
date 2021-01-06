@@ -26,7 +26,12 @@ Rellenar
 
 ## **Visión global del proceso de desarrollo**
 
-Rellenar
+En este apartado daremos una visión global de los distintos procesos que se han seguido durante el desarrollo de todo el proyecto.
+
+Trabajamos a través de la aplicación de Github donde pertenecemos a una organización en la que se encuentran los integrantes de los distintos equipos de nuestro grupo llamado Guadalfeo. Este grupo está organizado de tal forma que se han creado subgrupos en los que cada uno se encarga de implementar los distintos incrementos funcionales para cada submódulo del proyecto Decide.
+
+Cada equipo se encargará de trabajar en los módulos que hayan escogido y deberán poner en común todo el trabajo realizado en los plazos establecidos del proyecto. Para poder realizar dichas tareas necesitaremos crear un repositorio a partir de uno tomado como base, donde se integrarán las distintas funcionalidades que se realizarán durante el proyecto. En nuestro caso, hemos creado un repositorio en el que vamos a trabajar con el submódulo de Voting.
+
 
 ## **Entorno de desarrollo**
 
