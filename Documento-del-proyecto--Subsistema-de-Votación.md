@@ -97,7 +97,25 @@ Rellenar
 Rellenar
 
 ## **Gestión de la construcción e integración continua**
-Rellenar
+**Aún por acabar**
+Hemos usado la técnica de integración continúa vista en la asignatura y cuya idea la tuvo Martin Fowler. Esta técnica se ha tenido que adaptar a la asignatura debido a ser un proyecto de menor alcance.
+
+El contexto del proyecto es el siguiente: cuatro subequipos con un único repositorio de código general (Decide-Full-Guadalfeo-General) y cada equipo luego con su propio repositorio, Decide-Full-Guadalfeo-Votación en nuestro caso.
+
+Para automatizar los builds se ha usado Travis, la herramienta sugerida en la asignatura ([Aquí nuestro repositorio](https://travis-ci.com/github/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones)). Esto nos ha servido para comprobar que funcionaban los builds y que además el resto de equipos pudieran ver el estado de nuestra rama. Aunque hubo en algún momento tuvimos que trabajar sin integrar la parte de un equipo y por eso empezaron a dar fallos.
+
+En nuestro grupo se lanza Travis con cada rama porque queríamos dar la posibilidad a cada persona que experimentase con travis y que pudiera dejarlo funcionando en su rama, aunque sabemos que no necesariamente debe funcionar en todas, especialmente nos fijaremos en los builds de develop y nos ponemos como obligación que esté correcto antes de fusionarlo con máster.
+Los builds también son autotesteables, es decir, travis corre los tests que tenemos preparados por nosotros y nos muestra el resultado.
+Respecto a la frecuencia de los commits sugerida por esta técnica lo hemos tenido que adaptar dado que era inviable un commit diario debido al alcance del proyecto.
+
+Otra herramienta usada para la integración continua, es Codacy, también sugerida en la asignatura. Herramienta de gran importancia para generar un código de calidad que nos ayude a controlar la deuda técnica y que nos ayude también a hacer nuestro código más entendible para el resto de equipos con los que estamos trabajando, a continuación se puede ver el enlace para nuestro sitio en codacy.
+([Aquí nuestro repositorio](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/dashboard?branch=develop))
+Tanto los badges de Codacy como los de Travis se pueden encontrar en nuestro repositorio de equipo en github, están puestos en el README para que así sea accesible en la página principal
+ 
+En Codacy la rama principal elegida es develop, aunque se pueden ver algunas más.
+
+Codacy nos ofrece una gran cantidad de medidores que se pueden ver en el siguiente enlace:  https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/patterns/list 
+
 
 ## **Gestión de liberaciones, despliegue y entregas**
 
