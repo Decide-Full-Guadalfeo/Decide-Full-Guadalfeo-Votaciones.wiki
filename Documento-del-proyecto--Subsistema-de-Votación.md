@@ -114,7 +114,7 @@ Tanto los badges de Codacy como los de Travis se pueden encontrar en nuestro rep
  
 En Codacy la rama principal elegida es develop, aunque se pueden ver algunas más.
 
-Codacy nos ofrece una gran cantidad de medidores que se pueden ver en el siguiente enlace:  https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/patterns/list 
+Codacy nos ofrece una gran cantidad de medidores que se pueden ver en [este enlace](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/patterns/list)
 
 
 ## **Gestión de liberaciones, despliegue y entregas**
