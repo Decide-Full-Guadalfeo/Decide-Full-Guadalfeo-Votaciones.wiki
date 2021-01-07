@@ -96,19 +96,40 @@ También se podría desplegar en una máquina virtual con Vagrant siguiendo los 
 
 
 ## **Gestión de incidencias**
-Cómo redactar una issue:
+## **Gestión de incidencias internas**
+El **proceso de gestión de las incidencias internas** es el siguiente:cuando se cree una incidencia, esta deberá ser añadida al proyecto de nuestro repositorio en Github para que esté en el tablero Kanban del mismo, por lo que al crearla automáticamente estará en el estado “To do”. Luego, una vez la persona encargada de resolverla se ponga a ello, moverá la incidencia a la columna “In progress”, que refleja el nuevo estado de la incidencia. Finalmente, en caso de que termine la issue, la persona encargada de resolverla la moverá a la columna “Done”, y luego la persona encargada de revisar su trabajo velará por que la incidencia esté correctamente resuelta. En caso de que lo esté, el revisor o revisora mergeará los nuevos cambios si fuera necesario y cerrará la incidencia. Si no lo estuviera, la volvería a marcar como “In progress” y el encargado de hacerla tendría que repetir el proceso. Lo mismo ocurriría si se hubiese cerrado la incidencia de forma prematura, se reabriría y se volvería a poner en “In progress” y se seguiría el mismo procedimiento de antes.
 
-Título: Vamos a distinguir tareas en las que se realiza algo para cumplir con los entregables del proyecto, cuyo título sería TaskXXX: explicación breve, e incidencias en las que se arreglen fallos o se configuren aspectos secundarios del proyecto, cuyo título sería Incidencia: explicación breve.
+Para redactar una incidencia, se sigue esta **plantilla** general, que se detallará luego más abajo:
 
-Asignados(roles): Serán 2 miembros del equipo, uno encargado de completarla y otra encargada de revisarla y mergear los cambios si fuera necesario. En las tareas, hemos organizado al equipo en parejas para que uno revise el trabajo del otro, por lo que en la descripción figuraría quién es el encargado de hacerla y quién de revisarla, y en las incidencias la persona que la cree es la responsable de revisar el trabajo de la persona que se la asigne.
+**Título**: Se trata de una explicación breve. El cómo se redacta se explica más abajo.
 
-Descripción: Explicación detallada de lo que se tiene que hacer y que contenga la información de quién es la persona que tiene que hacerla y quién de revisarla.
+**Asignados**(roles): Serán 2 miembros del equipo, uno encargado de completarla y otra encargada de revisarla y mergear los cambios si fuera necesario. En las tareas, hemos organizado al equipo en parejas para que uno revise el trabajo del otro, por lo que en la descripción figuraría quién es el encargado de hacerla y quién de revisarla, y en las incidencias la persona que la cree es la responsable de revisar el trabajo de la persona que se la asigne.
 
-Etiquetas(tipo y prioridad): Documentation, Bug, Feature, Configuration, Deployment serán los tipos de incidencias, que vendrán como una etiqueta de la incidencia, y después los tipos de prioridad, que serán Alta,Media y Baja, que también vendrá como una etiqueta.
+**Descripción**: Explicación detallada de lo que se tiene que hacer y que contenga la información de quién es la persona que tiene que hacerla y quién de revisarla.
 
+**Etiquetas**(tipo y prioridad): Documentation, Bug, Feature, Configuration, Deployment serán los tipos de incidencias, que vendrán como una etiqueta de la incidencia, y después los tipos de prioridad, que serán Alta,Media y Baja, que también vendrá como una etiqueta. La prioridad de una incidencia puede variar durante el desarrollo del proyecto.
 
+En lo referente a las incidencias internas de nuestro proyecto, nuestro equipo ha distinguido los siguientes tipos:
+* 	Documentation
+* 	Bug
+* 	Feature
+* 	Configuration
+* 	Deployment
 
-Cómo se gestiona una incidencia: Cuando se cree una incidencia, esta tiene que ser añadida al proyecto para que esté en el tablero Kanban del mismo. Entonces, una vez creada se pondrá en el estado "To do", luego, la persona encargada de hacerla una vez se ponga con ella la pondrá en estado "In progress", y una vez que termine, la pondrá en "Done" y la persona encargada de revisarla una vez le haya dado el visto bueno la mergeará si es necesario y la cerrará. En el caso de que no le diera el visto bueno, volvería a estar en "In progress" y así sucesivamente.
+A continuación, se describirá en qué consiste cada tipo de incidencia y cómo se va gestionando la solución de la misma:
+
+* 	Las incidencias con la etiqueta **Documentation** son aquellas en las que se requiere la redacción de algún tipo de documento que luego debe ser añadido al proyecto. En nuestro caso, las denotamos como tareas que van en el tablero Kanban de nuestro proyecto en GitHub, pero que no requieren la creación de una nueva rama ya que lo que se redacte debe ser incluido en el apartado de la wiki de nuestro repositorio en GitHub que corresponda. Para crear este tipo de incidencia, basta con darle un título descriptivo en el que se indique qué es lo que se debe redactar, de la forma: “Task XXX: título descriptivo” y luego se le añade una breve descripción en la que se explique resumidamente lo que se debe hacer. Este tipo de incidencias las hemos hecho autoasignables ya que el resultado final de la wiki es algo que será revisado en común. Un ejemplo de esto sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/29 
+
+* 	Las incidencias con la etiqueta **Bug** son aquellas relacionadas con la resolución de algún fallo o comportamiento no deseado de nuestro sistema. En nuestro proyecto, lo que hemos hecho es que si alguien observa un problema, redacte él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y opcionalmente una imagen que lo muestre y alguna pista para resolverlo. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, el título sería del estilo “Incidencia: título descriptivo”. Para resolverlas, un ejemplo de esto sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/33 y https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/44 
+
+* 	Las incidencias con la etiqueta **Feature** son aquellas en las que se produce un incremento en la funcionalidad del sistema y se añaden nuevas características. En este caso, el título sería de la forma “Task XXX: título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba. Un ejemplo de este tipo de incidencias sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/15 
+
+* 	Las incidencias con la etiqueta **Configuration** son aquellas en las que se configuran y modifican elementos que no suponen un incremento de la funcionalidad como tal, pero que nos permite hacer cosas como desplegar la aplicación en Docker. La creación de este tipo de incidencias sería igual a las de la etiqueta Feature. Un ejemplo de ello sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/5 
+
+* 	Por último, las incidencias con la etiqueta **Deployment**, que son aquellas relacionadas con el despliegue de la página en la web, en nuestro caso en una app de Heroku. La creación de este tipo de incidencias también sigue el mismo procedimiento que las incidencias con la etiqueta “Feature”. Un ejemplo de esto sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/18 
+
+## **Gestión de incidencias externas**
+
 
 ## **Gestión del código fuente**
 Rellenar
