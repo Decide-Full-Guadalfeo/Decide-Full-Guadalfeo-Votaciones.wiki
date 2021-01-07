@@ -96,7 +96,16 @@ También se podría desplegar en una máquina virtual con Vagrant siguiendo los 
 
 
 ## **Gestión de incidencias**
-Rellenar
+Cómo redactar una issue:
+
+Título: Vamos a distinguir tareas en las que se realiza algo para cumplir con los entregables del proyecto, cuyo título sería TaskXXX: explicación breve, e incidencias en las que se arreglen fallos o se configuren aspectos secundarios del proyecto, cuyo título sería Incidencia: explicación breve.
+Asignados(roles): Serán 2 miembros del equipo, uno encargado de completarla y otra encargada de revisarla y mergear los cambios si fuera necesario. En las tareas, hemos organizado al equipo en parejas para que uno revise el trabajo del otro, por lo que en la descripción figuraría quién es el encargado de hacerla y quién de revisarla, y en las incidencias la persona que la cree es la responsable de revisar el trabajo de la persona que se la asigne.
+Descripción: Explicación detallada de lo que se tiene que hacer y que contenga la información de quién es la persona que tiene que hacerla y quién de revisarla.
+Etiquetas(tipo y prioridad): Documentation, Bug, Feature, Configuration, Deployment serán los tipos de incidencias, que vendrán como una etiqueta de la incidencia, y después los tipos de prioridad, que serán Alta,Media y Baja, que también vendrá como una etiqueta.
+
+
+
+Cómo se gestiona una incidencia: Cuando se cree una incidencia, esta tiene que ser añadida al proyecto para que esté en el tablero Kanban del mismo. Entonces, una vez creada se pondrá en el estado "To do", luego, la persona encargada de hacerla una vez se ponga con ella la pondrá en estado "In progress", y una vez que termine, la pondrá en "Done" y la persona encargada de revisarla una vez le haya dado el visto bueno la mergeará si es necesario y la cerrará. En el caso de que no le diera el visto bueno, volvería a estar en "In progress" y así sucesivamente.
 
 ## **Gestión del código fuente**
 Rellenar
