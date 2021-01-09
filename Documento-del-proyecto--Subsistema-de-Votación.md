@@ -42,9 +42,10 @@ Las issues pasarán por diferentes estados empezando en “New Issue” a “In 
 Se creará una rama “fix” para arreglar los posibles bugs que surjan durante el desarrollo del proyecto, creándola a partir de “develop”.
 
 * Funcionalidades: Para trabajar en las distintas funcionalidades vamos a utilizar la rama que pertenezca a dicha funcionalidad y en la que cada miembro asignado debe empezar con la implementación de lo detallado en la issue. A la hora de subir al repositorio todos los cambios que hayamos realizado, vamos a realizar un commit donde hemos desarrollado una plantilla que hemos definido al comienzo del desarrollo del proyecto y siguiendo el modelo de buenas prácticas de commits, distinguiendo lo siguiente:
-            <type>:<subject>
-	
-		<body>
+
+             type:subject
+
+             body
 
 Donde:
 1. 	Type: Que puede tomar los siguientes valores:
