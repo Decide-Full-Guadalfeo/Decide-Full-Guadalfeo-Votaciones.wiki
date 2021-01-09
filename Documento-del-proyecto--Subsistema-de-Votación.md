@@ -32,6 +32,31 @@ Trabajamos a través de la aplicación de Github donde pertenecemos a una organi
 
 Cada equipo se encargará de trabajar en los módulos que hayan escogido y deberán poner en común todo el trabajo realizado en los plazos establecidos del proyecto. Para poder realizar dichas tareas necesitaremos crear un repositorio a partir de uno tomado como base, donde se integrarán las distintas funcionalidades que se realizarán durante el proyecto. En nuestro caso, hemos creado un repositorio en el que vamos a trabajar con el submódulo de Voting.
 
+A continuación, vamos a definir las distintas fases y herramientas en las que se compone el desarrollo del proyecto.
+* Reuniones: Realizar reuniones para decidir las tareas que se van a asignar a cada miembro del equipo y para realizar el seguimiento del trabajo realizado. Utilizamos la herramienta Discord para la comunicación entre los integrantes tanto de nuestro equipo como de los demás equipos.
+
+* Issues: Se crearán las issues en Github correspondientes a los incrementos que le haya sido asignada a los miembros. Las issues se componen de la siguiente información: Nombre (que en caso de ser una incidencia empezará por “Incidencia:” y en otro caso contendrán “TaskXXX:” siendo XXX un identificador), Persona asignada, etiqueta y proyecto.
+Las issues pasarán por diferentes estados empezando en “New Issue” a “In progress” cuando se empiece a trabajar en la funcionalidad. Una vez finalizado el trabajo se pasará la issue a “Done” y se revisará y cerrará. En el caso en el que una issue que esté en “Done” contenga algún error que se necesite corregir se podrá volver a su estado de “In progress”, repitiendo el proceso anterior.
+
+* Ramas: Nos basaremos en GitFlow creando una rama “develop” a partir de la rama “master” donde se integrarán todos los cambios realizados durante el desarrollo del proyecto. Para trabajar en nuevas funcionalidades se creará una rama “feature” a partir de “develop” y se volverá a incorporar a dicha rama una vez finalizada la función. Estas ramas servirán para implementar nuevas características. La nomenclatura que utilizaremos será “feature/TaskXXX” donde “TaskXXX” es el identificador de la issue en Github.
+Se creará una rama “fix” para arreglar los posibles bugs que surjan durante el desarrollo del proyecto, creándola a partir de “develop”.
+
+* Funcionalidades: Para trabajar en las distintas funcionalidades vamos a utilizar la rama que pertenezca a dicha funcionalidad y en la que cada miembro asignado debe empezar con la implementación de lo detallado en la issue. A la hora de subir al repositorio todos los cambios que hayamos realizado, vamos a realizar un commit donde hemos desarrollado una plantilla que hemos definido al comienzo del desarrollo del proyecto y siguiendo el modelo de buenas prácticas de commits, distinguiendo lo siguiente:
+            <type>:<subject>
+	
+		<body>
+
+Donde:
+1. 	Type: Que puede tomar los siguientes valores:
+	* feat: para las features, es decir, añadir nuevas funcionalidades.
+	* fix: para la corrección de código ya implementado.
+	* docs: para la creación de toda la documentación.
+	* refactor: para la refactorización de código existente.
+	* test: para las pruebas de las funcionalidades implementadas o del funcionamiento de algún proceso en concreto.
+2. 	Subject: Se añadirá una breve descripción del commit realizado, limitado a 50 caracteres. 
+3. 	Body: Donde explicaremos qué se ha hecho en el commit, no el cómo, así como la issue asociada al commit.
+
+
 
 ## **Entorno de desarrollo**
 
