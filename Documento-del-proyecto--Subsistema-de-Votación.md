@@ -244,4 +244,25 @@ Esta política de nombrado se aplicará a las ramas de release que se creen desd
 Rellenar
 
 ## **Conclusión y trabajo futuro**
-Rellenar
+Durante este trabajo lo primero a destacar es un uso eficaz de GitHub. En primer lugar, lo más destacable es lo eficaz del uso de github a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
+
+También, aunque al principio nos ralentizaba el escribir una issue siguiendo una convención definida y ha habido algunos fallos, pronto nos acostumbramos y creemos que esto ayuda a tener una mejor trazabilidad y sobre todo al mirar retrospectivamente lo hecho.
+
+Algo que nos ha funcionado bien es el “pair-programming” visto en otras asignaturas que nos ha ayudado a detectarnos errores y a facilitar la colaboración entre compañeros para tareas más complicadas.
+
+Hemos visto en Travis y en Codacy un gran potencial sobre todo en proyectos más grandes, en un par de casos nos ha salvado de mergear ramas que contenian fallos a ramas principales.
+
+En cuanto al trabajo del grupo aislado se ha mantenido una comunicación fluida y en cuanto la programación se ha hecho todo lo que había definido.
+
+En cuanto a la integración con otros equipos se ha mantenido una buena comunicación, lo que ha facilitado la propia integración del código, como cosa a mejorar es que podríamos haber usado más el repositorio general en lugar de vernos el código mutuamente e irlo integrando en nuestro repositorio.
+Tampoco se ha hecho un buen uso de Clockify ya que algunos han olvidado apuntar algunos tiempos de trabajo hechos.
+
+En cuanto al trabajo en nuestro equipo ha sido muy fluido, con un reparto equitativo de las tareas y una buena respuesta ante nuevas Issues que iban saliendo.
+
+Como posibles mejoras del programa se incluyen las siguientes:
+
+1.	Una url más acertadas para las APIS.
+2.	Usar un método Delete para las primarias en lugar de pasar una acción por el body en APIS.
+3.	Hay funciones que que comparten código en un lugar y otros, se podría crear una función común.
+4.	Se podría añadir una función que borren las votaciones generales para dejar el programa limpio una vez celebradas.
+
