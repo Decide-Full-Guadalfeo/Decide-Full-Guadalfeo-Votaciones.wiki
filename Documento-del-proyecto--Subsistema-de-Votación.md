@@ -21,7 +21,7 @@ Rellenar
 
 ## **Descripción del sistema**
 
-El Sistema Decide es un sistema de voto electrónico con fin educativo orientado al mundo universitario, para facilitar las elecciones de delegados de los centros de enseñanza, los delegados de los distintos cursos de cada titulación y los candidatos a la delegación de alumnos.  El sistema básico de votación con voto secreto y seguro criptográficamente de punto a punto, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos.
+El Sistema Decide es un sistema de voto electrónico con fin educativo orientado al mundo universitario, para facilitar las elecciones de delegados de los centros, los delegados de los distintos cursos y los candidatos a la delegación de alumnos.  Es un sistema básico de votación con voto secreto y seguro criptográficamente de punto a punto, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos.
 
 Es un sistema de software libre, cuyo código se puede encontrar en este repositorio https://github.com/wadobo/decide, este sistema aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web.
 Decide está compuesto por 8 módulos independientes, estos no dependen de un lenguaje de programación y están conectados mediante APIs. Como consecuencia del uso de APIs podemos distribuir la carga en diferentes máquinas y es más simple abordar una tarea concreta. 
