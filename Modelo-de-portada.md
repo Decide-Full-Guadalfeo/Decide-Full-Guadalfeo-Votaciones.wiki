@@ -12,3 +12,9 @@
   * [Romero Rioja, Fernando](https://github.com/ferromrio)
 
 ## **Enlaces de interés:**
+  * [Repositorio de código del subsistema Votaciones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones)
+  * [Repositorio de código de Decide-Guadalfeo](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General)
+  * [Módulo votación desplegado](http://guadalfeo-votaciones-prod.herokuapp.com/admin)
+       * Usuario administrador: root
+       * Contraseña: complexpassword
+  * Decide-Guadalfeo desplegado
