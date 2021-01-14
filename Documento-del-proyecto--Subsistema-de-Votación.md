@@ -42,28 +42,27 @@ Las issues pasarán por diferentes estados empezando en “New Issue” a “In 
 Se creará una rama “fix” para arreglar los posibles bugs que surjan durante el desarrollo del proyecto, creándola a partir de “develop”.
 
 * Definición de las funcionalidades: Para trabajar en las distintas funcionalidades vamos a utilizar la rama que pertenezca a dicha funcionalidad y en la que cada miembro asignado debe empezar con la implementación de lo detallado en la issue. A la hora de subir al repositorio todos los cambios que hayamos realizado, vamos a realizar un commit donde hemos desarrollado una plantilla que hemos definido al comienzo del desarrollo del proyecto y siguiendo el modelo de buenas prácticas de commits, distinguiendo lo siguiente:
-<type>:<subject>
+
+        type : subject
 	
-		<body>
+		body
 
 Donde:
-
-
-•	Type: Que puede tomar los siguientes valores:
-o	feat: para las features, es decir, añadir nuevas funcionalidades.
-o	fix: para la corrección de código ya implementado.
-o	docs: para la creación de toda la documentación.
-o	refactor: para la refactorización de código existente.
-o	test: para las pruebas de las funcionalidades implementadas o del funcionamiento de algún proceso en concreto.
-•	Subject: Se añadirá una breve descripción del commit realizado, limitado a 50 caracteres. 
-•	Body: Donde explicaremos qué se ha hecho en el commit, no el cómo, así como la issue asociada al commit.
+1. Type: Que puede tomar los siguientes valores:
+     *  feat: para las features, es decir, añadir nuevas funcionalidades.
+     * 	fix: para la corrección de código ya implementado.
+     * 	docs: para la creación de toda la documentación.
+     * 	refactor: para la refactorización de código existente.
+     * 	test: para las pruebas de las funcionalidades implementadas o del funcionamiento de algún proceso en concreto.
+2. Subject: Se añadirá una breve descripción del commit realizado, limitado a 50 caracteres. 
+3. Body: Donde explicaremos qué se ha hecho en el commit, no el cómo, así como la issue asociada al commit.
 
 * Pull-request: Una vez que cada miembro termine su tarea y realice un cambio en la rama que corresponda y eso suponga un incremento en el proyecto, se hará una pull request con todos aquellos cambios que se consideren oportunos. Se integrarán principalmente a la rama develop desde la rama que se haya trabajado, siguiendo la técnica “peer reviews”, que consiste en que cada desarrollador tendrá asignada una pareja que revisará las pull request y se encargará de aceptar o rechazar los cambios, realizando el merge en caso de que sean validados. En el caso de que los cambios sean rechazados, se deberá aportar una explicación del porqué y el desarrollador que creó la pull request deberá corregir los errores o cambios que se hayan solicitado y repetir el proceso.
 Las parejas que han sido asignadas de manera aleatoria son las siguientes:
 
-•	Juan Fernández Fernández y Estefanía Ganfornina Triguero.
-•	Javier García Cerrada y Fernando Romero Rioja.
-•	Francisco José Perejón Barrios y Pedro Pablo Carvajal Moreno.
+     * 	Juan Fernández Fernández y Estefanía Ganfornina Triguero.
+     * 	Javier García Cerrada y Fernando Romero Rioja.
+     * 	Francisco José Perejón Barrios y Pedro Pablo Carvajal Moreno.
 
 
 ## **Entorno de desarrollo**
