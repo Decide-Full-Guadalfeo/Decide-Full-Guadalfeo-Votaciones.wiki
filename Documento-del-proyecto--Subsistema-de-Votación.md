@@ -167,7 +167,115 @@ Finalmente tenemos las incidencias externas que nos pongan otros interesados, en
 
 
 ## **Gestión del código fuente**
-Rellenar
+
+### **Estrucutra de la organización**
+Para la gestión del código fuente, al estar en un proeycto full, estamos usando una organización en GitHub en la que hay un repositorio para cada equipo más un repositorio general.
+
+Cada equipo ha trabajado en su repositorio de forma individual, aunque llevando a cabo las peticiones que se hacían a través de las reuniones generales y por las herramientas de comunicación. En estos repositorios, cada equipo ha definido su modo de trabajo.
+
+Por otro lado, en el repositorio general, se irá subiendo el código de los equipos una vez incrementando en sus propios repositorios. Para ello, hay una rama para equipo. En nuestro caso es la llamada “votacion”. 
+
+Para la entrega del M3 todos los equipos deberán tener en sus respectivas ramas sus incrementos y se hará una reunión grupal para realizar la integración.
+
+### **Política de ramas**
+En nuestro repositorio, estamos usando una política de ramas basada en GitFlow puesto que ya estamos habituados a ellas de asignaturas previas y consideramos que nos facilita la gestión de las ramas y optimiza el flujo de trabajo. 
+
+Por tanto, podemos distinguir dos ramas principales:
+
+- Master: en esta se encontrará la versión en producción y por lo tanto cualquier versión que se suba a ella debe estar ya preparada y comprobada. 
+
+- Develop: en esta rama vamos introduciendo las nuevas funcionalidades y en la que está el código que conformará la siguiente versión planificada del proyecto.
+
+**Cómo desarrollar las ramas de cada feature:**
+
+Para trabajar en las nuevas funcionalidades y en los cambios que deberemos implementar, hemos decidido realizar un enfoque por features.
+
+De esta forma, por cada nueva feature, se creará una rama a partir de la rama develop y que deberán incorporarse siempre a dicha rama develop.
+
+En estas ramas podremos implementar las nuevas características independientemente, y una vez terminadas y probadas, se incorporarán a la rama develop para pasar a las siguientes fases que describimos en los siguientes apartados.
+
+La nomenclatura será feature/taskXXX donde taskXXX es el identificador asociado a la issue en el proyecto de GitHub.
+
+**Preparar los lanzamientos:**
+
+Antes de realizar las entregas del proyecto se deberá producir un lanzamiento, en el cual se encuentren los contenidos de la rama Develop. Estos contenidos estarán compuestos de las diferentes features que serán añadidas a la rama Develop una vez se compruebe que no haya errores.
+
+Los cambios de la rama Release se subirán a Master como a develop (para disponer del código actualizado en esta última rama en caso de que se hagan cambios en la rama de release).
+
+**Cómo abordar los bugs en la fase de implementación:**
+
+Si detectamos algún comportamiento no deseado durante la fase de implementación, deberemos rellenar una incidencia como se indica en la parte pertinente de este documento. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre donde nombre sea un resumen en dos o tres palabras del fallo que se va solucionar. 
+
+En esta rama deberá implementar los cambios que sean necesarios para la resolución del problema y una vez que esté arreglado esa rama deberá regresar a develop haciendo uso de las pull-requests.
+
+**Cómo abordar los fallos en producción:**
+
+Aunque el código que se suba a master tiene que estar muy bien revisado, sabemos que el software nunca está libre de fallos y, por tanto, cabe la posibilidad de que descubramos bugs en producción.
+
+Cuando esto ocurra, deberemos hacer uso de las ramas de hotfix. Como es lógico, se crearán desde la rama master y su nomenclatura será hotfix/X.Y.X donde X.Y.Z será la versión que se encuentre en ese momento en master.
+
+Una vez que se resuelva el bug, la rama de hotfix deberá devolverse a master, pero también a develop puesto que allí también se encontrará el fallo y no queremos que se reintroduzca en el siguiente lanzamiento. 
+
+### **Commits**
+
+Cuando debamos realizar una tarea que implique código, deberemos usar los commits para organizar los cambios que se suben. Además, si se siguen un formato concreto como vamos a indicar a continuación, podemos obtener mucha información en GitHub que será de utilidad.
+
+En primer lugar, deberemos realizar commits cuando tengamos algún incremento que queremos que sea recordado y accesible posteriormente, tanto localmente como en remoto cuando hagamos push al repositorio de GitHub.
+
+En cuanto al formato, para los mensajes de commit definiremos una política concreta, de esta forma siempre seguiremos el mismo formato, facilitando el análisis de los commits y además aprovecharemos al máximo las herramientas que ofrecen tanto Git como GitHub.
+
+La política será la siguiente (ténganse en cuenta la línea en blanco):
+    
+    <type>:<subject>
+    
+    <body>
+
+Donde:
+
+
+- Type puede tomar los siguientes valores:
+1.  feat: para las features, es decir, añadir nuevas funcionalidades.
+2.  fix: para la corrección de código ya implementado,
+3.  docs: para la documentación.
+4.  refactor: para la refactorización de código existente.
+5.  test: para las pruebas.
+- Subject será una breve descripción del commit, limitado a 50 caracteres. 
+- Body: para explicar qué se ha hecho en el commit, no el cómo, así como la issue asociada al commit.
+
+Un ejemplo de mensaje de commit es el [siguiente](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/commit/5db0673cbdd4ab9bb5cc42979b8817d10762aed6 ):
+
+![imagen](https://user-images.githubusercontent.com/56033783/104607920-9e355f80-5681-11eb-94ab-6d23b3dae629.png)
+
+Y podemos ver que gracias a poner la issue a la que referencia el commit, si entramos en los detalles de dicha [issue](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/69), aparecen los commits:
+
+![imagen](https://user-images.githubusercontent.com/56033783/104608238-f3717100-5681-11eb-83dc-6bbb6895d45d.png)
+
+### **Pull requests**
+
+Como hemos explicado en la estrategia de ramas, cada miembro del equipo de desarrollo cuando tenga asignada una tarea se creará una rama de feature para realizarla.
+
+ Entonces, una vez que un desarrollador haya terminado su tarea, hará una pull request con lo que haya avanzado. 
+
+Como vamos a seguir la técnica de “peer reviews”, y al tener un número par de miembros, cada desarrollador tendrá una pareja a la que revisará los pull requests que haga y se encargará de hacer el merge una vez compruebe que todo está correcto, y viceversa. En nuestro caso, esas parejas, decididas aleatoriamente, serán:
+
+- Juan Fernández Fernández y Estefanía Ganfornina Triguero.
+- Javier García Cerrada y Fernando Romero Rioja.
+- Francisco José Perejón Barrios y Pedro Pablo Carvajal Moreno.
+
+Por tanto, al hacer el desarrollador una pull request, deberá poner como revisor a su compañero:
+
+![imagen](https://user-images.githubusercontent.com/56033783/104608366-12700300-5682-11eb-9760-a7fa18d80ca7.png)
+
+El revisor deberá revisar los cambios y darles el visto bueno o denegarlos, en cuyo caso deberá explicar el motivo.
+
+En el siguiente [ejemplo](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/pull/98) vemos un caso en el que ha sido aceptada por un compañero: 
+
+![imagen](https://user-images.githubusercontent.com/56033783/104608429-26b40000-5682-11eb-9c1c-8f2b9dd5d080.png)
+
+En el caso de que el merge no sea trivial y haya que resolver conflictos, será el revisor el encargado de hacerlo.
+
+Por otra parte, para las ramas de fix el enfoque será muy parecido, se pedirá una pull-request de dicha rama a develop pero el revisor en este caso será aquel miembro que redactara la incidencia asociada.
+
 
 ## **Gestión de la construcción e integración continua**
 Hemos usado la técnica de integración continúa vista en la asignatura y cuya idea la tuvo Martin Fowler. Esta técnica se ha tenido que adaptar a la asignatura debido a ser un proyecto de menor alcance.
