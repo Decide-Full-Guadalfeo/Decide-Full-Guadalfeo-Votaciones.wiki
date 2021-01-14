@@ -1,5 +1,5 @@
 # **Decide-Guadalfeo-Votaciones**
-  * grupo 1
+  * Grupo 1
   * Curso escolar: 2020/2021
   * Asignatura: Evolución y gestión de la configuración
   * Milestone en el que se entrega la documentación: M3/M4
