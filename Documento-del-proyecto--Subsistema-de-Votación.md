@@ -78,6 +78,28 @@ Se creará una rama “fix” para arreglar los posibles bugs que surjan durante
 
 * Política de Pull-Request: Una vez que cada miembro termine su tarea y realice un cambio en la rama que corresponda y eso suponga un incremento en el proyecto, se hará una pull request con todos aquellos cambios que se consideren oportunos. Se integrarán principalmente a la rama develop desde la rama que se haya trabajado, siguiendo la técnica “peer reviews”, que consiste en que cada desarrollador tendrá asignada una pareja que revisará las pull request y se encargará de aceptar o rechazar los cambios.
 
+* Utilizaremos la herramienta de Travis para que cuando hagamos algún commit a las ramas se ejecuten todas las pruebas disponibles, informándonos de los posibles errores que se produzcan antes de poder mergearlos con las ramas develop y master, ya que no queremos ningún tipo de errores en estas ramas. Debemos tener especial atención en las builds que se realicen en la rama develop, ya que es la rama que se va a mergear directamente con master.
+
+* Codacy: Con esta herramienta conseguiremos realizar un análisis automatizado para nuestro código, donde necesitaremos que solo realice dicho análisis para nuestro repositorio, ya que queremos obtener los resultados para nuestro submódulo y que no interfiera con el de los demás módulos. Desde Codacy seremos capaces de gestionar de una manera mucho más eficiente la calidad de nuestro código así como encontrar posibles fallas de seguridad y los “bad smells” que necesitaremos corregir.
+
+* Heroku: Mediante esta herramienta vamos a ser capaces de desplegar nuestra aplicación de manera remota, ya que al tratarse de un servicio de computación en la nube nos permitirá realizar un alojamiento de la aplicación que estamos desarrollando. Una vez que se haya realizado correctamente el build de Travis en la rama master y sin ningún fallo, se desplegará automáticamente la aplicación en Heroku y estará disponible para todo el mundo, completando así el proceso de desarrollo.
+
+Se pone como ejemplo el siguiente cambio para abordar todo el proceso hasta tenerlo en producción:
+
+Actualizar las pruebas de las votaciones primarias, ya que se ha actualizado el modelo añadiendo nuevos atributos.
+
+Primero crearemos la issue en nuestro repositorio de Github siguiendo las directrices establecidas en el apartado de Gestión de Incidencias. Una vez creada la issue se le asignará a una persona encargada de resolverla y una persona encargada de revisarla. 
+A continuación, la issue se pasará a “To Do” cuando se empiece con su realización y se resolverá creando la rama “fix” correspondiente según lo explicado en el apartado de Gestión del código fuente. El desarrollador trabajará en local para que no afecte a nada del proyecto y una vez haya finalizado realizará el commit siguiendo la plantilla establecida en el apartado de Gestión del código fuente y se subirán los cambios a la rama correspondiente, asociando la issue en el mensaje de commit.
+
+Una vez realizado el push al repositorio y observar que están dichos cambios en la rama se deberá realizar una pull request hacia la rama develop, donde se le asignará al compañero que corresponda revisar los cambios que han sido realizados siguiendo lo establecido en el apartado de Gestión del código fuente. Si se dan por buenos los cambios se realizará la pull request y se mergerá la rama a develop. Si, por el contrario, los cambios son rechazados se volverá a trabajar en la misma rama hasta resolver el problema. 
+
+A continuación, el miembro encargado de revisar la issue revisará que esté todo correctamente y seleccionará la incidencia como “Done” y a continuación se procederá con su cierre.
+
+Una vez que se hayan implementado todos los cambios en la rama develop y se compruebe que todo funciona correctamente, se realizará una cobertura en Travis para que corra todos los tests y compruebe que no haya errores antes de integrar los cambios a master. Una vez finalizado el análisis, Travis se pondrá en contacto con la herramienta Codacy para realizar una cobertura del código y comprobar que no haya fallas en el sistema.
+
+Deberemos asociar una release a la rama master para tener el historial de versiones siempre disponible en nuestro módulo.
+
+A continuación, se integrarán los cambios de develop a la rama master donde se volverán a realizar otra vez las coberturas tanto de Travis como de Codacy y se deberá incluir también el despliegue automatizado con Heroku, para que cuando terminen sin ningún fallo se consiga desplegar correctamente.
 
 ## **Entorno de desarrollo**
 
