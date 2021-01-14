@@ -6,12 +6,12 @@
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
 # Miembros del grupo (en orden alfabético según apellido):
-* Carvajal Moreno, Pedro Pablo
-* Fernández Fernández , Juan
-* Ganfornina Triguero, Estefanía
-* García Cerrada, Javier
-* Perejón Barrios, Francisco José
-* Romero Rioja, Fernando
+* [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)
+* [Fernández Fernández, Juan](https://github.com/juaferfer11)
+* [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)
+* [García Cerrada, Javier](https://github.com/JavierGarCe)
+* [Perejón Barrios, Francisco José](https://github.com/fraperbar)
+* [Romero Rioja, Fernando](https://github.com/ferromrio)
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
 * Total de reuniones presenciales: TRP
