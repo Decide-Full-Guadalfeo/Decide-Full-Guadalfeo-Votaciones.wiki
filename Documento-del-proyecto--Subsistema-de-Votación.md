@@ -170,25 +170,59 @@ Finalmente tenemos las incidencias externas que nos pongan otros interesados, en
 Rellenar
 
 ## **Gestión de la construcción e integración continua**
-**Aún por acabar**
 Hemos usado la técnica de integración continúa vista en la asignatura y cuya idea la tuvo Martin Fowler. Esta técnica se ha tenido que adaptar a la asignatura debido a ser un proyecto de menor alcance.
 
 El contexto del proyecto es el siguiente: cuatro subequipos con un único repositorio de código general (Decide-Full-Guadalfeo-General) y cada equipo luego con su propio repositorio, Decide-Full-Guadalfeo-Votación en nuestro caso.
 
-Para automatizar los builds se ha usado Travis, la herramienta sugerida en la asignatura ([Aquí nuestro repositorio](https://travis-ci.com/github/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones)). Esto nos ha servido para comprobar que funcionaban los builds y que además el resto de equipos pudieran ver el estado de nuestra rama. Aunque hubo en algún momento tuvimos que trabajar sin integrar la parte de un equipo y por eso empezaron a dar fallos.
+Para automatizar los builds se ha usado Travis, la herramienta sugerida en la asignatura [(Aquí nuestro repositorio)](https://travis-ci.org/github/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones). Esto nos ha servido para comprobar que funcionaban los builds y que además el resto de equipos pudieran ver el estado de nuestra rama. Aunque hubo en algún momento tuvimos que trabajar sin integrar la parte de un equipo y por eso empezaron a dar fallos.
 
 En nuestro grupo se lanza Travis con cada rama porque queríamos dar la posibilidad a cada persona que experimentase con travis y que pudiera dejarlo funcionando en su rama, aunque sabemos que no necesariamente debe funcionar en todas, especialmente nos fijaremos en los builds de develop y nos ponemos como obligación que esté correcto antes de fusionarlo con máster.
 
-Los builds también son autotesteables, es decir, travis corre los tests que tenemos preparados por nosotros y nos muestra el resultado.
-Respecto a la frecuencia de los commits sugerida por esta técnica lo hemos tenido que adaptar dado que era inviable un commit diario debido al alcance del proyecto.
+Los builds también son autotesteables, es decir, travis corre los tests que tenemos preparados por nosotros y nos muestra el resultado, además también hace el coverage por nosotros. Esto es una gran ventaja ya que no necesita consumir recursos de nuestra máquina y podemos centrarnos en otras cosas mientras se terminan de correr los tests y el coverage. Hemos configurado Travis para que solo corra los tests de nuestro módulo, así podemos ver los resultados antes y actuar en consecuencia.
 
-Otra herramienta usada para la integración continua, es Codacy, también sugerida en la asignatura. Herramienta de gran importancia para generar un código de calidad que nos ayude a controlar la deuda técnica y que nos ayude también a hacer nuestro código más entendible para el resto de equipos con los que estamos trabajando, a continuación se puede ver el enlace para nuestro sitio en codacy.
-([Aquí nuestro repositorio](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/dashboard?branch=develop))
-Tanto los badges de Codacy como los de Travis se pueden encontrar en nuestro repositorio de equipo en github, están puestos en el README para que así sea accesible en la página principal.
+Al tiempo de usar Travis nos pasó como a otros tantos compañeros y es que se nos acabaron los créditos de la prueba gratuita con Travis en travis-ci.com por lo que tuvimos que elegir entre usar travis-ci.org, intentar poner otra cuenta de algún compañero o mover todo el repositorio, primero hemos optado por moverlo todo a travis-ci.org aunque tiene un aviso de que cerrará en varias semanas, si esto ocurriera se trataría la opción de poner la cuenta de algún compañero y ya si no funcionara moveriamos el repositorio con todos los commits e issues a otro repositorio para así resetear el crédito gratuito.
+Respecto a la frecuencia de los commits sugerida por esta técnica lo hemos tenido que adaptar dado que era inviable un commit diario debido al alcance del proyecto por lo que
+
+Otra herramienta usada para la integración continua, es Codacy, también sugerida en la asignatura. Herramienta de gran importancia para generar un código de calidad que nos ayude a controlar la deuda técnica y que nos ayude también a hacer nuestro código más entendible para el resto de equipos con los que estamos trabajando, a continuación se puede ver el enlace para nuestro sitio en Codacy. El funcionamiento de esta herramienta es muy similar a otra herramienta como Sonar vista en otras asignaturas.[ Nuestro repositorio en Codacy.](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/dashboard)
+
+Tanto los badges de Codacy como los de Travis se pueden encontrar en nuestro repositorio de equipo, están puestos en el README para que así sea accesible en la página principal de Github.
+
+En Codacy la rama principal elegida es develop, aunque se pueden ver algunas más. Hemos decido ignorar los módulos de los compañeros (Con "Ignored files" en Codacy" y otros que no estaban cogidos para tener una visión más rápida y fácil del estado de nuestro código.
+
+El primer indicador de la calidad que nos fijamos una vez queremos ver que tantos los builds funcionan como la calidad del código es la esperada es si el build pasa correctamente, esto se puede ver cuando se hace un push en la propia rama con una marca de verificación (✓) verde en caso de haberlo pasado y una equis roja en caso de que falle.
+
+Travis siempre nos ofrece un log, que en el caso de que falle puede estar bien para ver que pruebas han fallado y tratar de arreglarlo, por ejemplo, con el siguiente [log de travis](https://travis-ci.org/github/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/builds/753935361) donde entre otros fallos nos dimos cuenta de que además de que teníamos que arreglar una prueba que ya estaba, una prueba que nos funcionaba en local no funcionaba en Travis y nos ayudó a darnos cuenta de que debíamos meter “selenium” en el archivo “requirements.txt”.
+
+También una vez que Travis estaba arreglado y que todas las pruebas deberían ir correctamente nos dimos cuenta de que había algunas veces que saltaba un error en Travis que se marcaba con una F en lugar de con una E, este error saltaba únicamente en Travis y no en nuestras máquinas y dado que era un error que se arreglaba relanzando el build en aquellas veces que fallaba, pensamos que era un error de la máquina virtual de Travis. 
+
+El resto de indicadores para saber la calidad de los build que se han usado corresponden a Codacy.
+
+El segundo indicador que usamos fue el "coverage", sin embargo, este tenía un número bajo al principio a pesar de que hacíamos pruebas a medida que hacíamos código, aunque los principales métodos y el modelo nuevo (candidatura) fueron probándose a medida que se incrementaba el proyecto, también observamos que si bien el nombre de los métodos aparecía en verde (significa que está cubierto por tests) la función aparecía cubierta de rojo. Por ejemplo el test que prueba crear una primaria desde la API está hecho (test_create_primary_coting_API) pero sin embargo, en Codacy, se puede ver el método en verde pero el resto en rojo. Pensábamos que se podía deber a que Travis no se ejecutaba correctamente al 100% y así fue, ya que una vez arreglado, cuando Travis podía correr las pruebas al completo ya se hacía la cobertura bien marcándonos una alta cobertura y los test marcados correctamente.
+
+Otro indicador que nos llamó la atención fue la complejidad, ya que en nuestro repositorio subió hasta un 7%, quisimos ver las razones de este aumento. Para ello fuimos a “Issues” y en “All patterns” pusimos “mccabee tool” que filtraba por las Issues que tuvieran que ver con la complejidad y vimos que tenía que ver con el tally y con el postproc además de con las APIS. Para los primeros dos métodos pensamos que era mejor no hacer nada ya que eran métodos que requerían esa complejidad. Para las APIS usamos la herramienta [lizard](http://www.lizard.ws/); que sirve para analizar un trozo de código online y vimos como cambiando cada “for in” para borrar los objetos por filtrar los objetos, obtener todos y borrarlos, la complejidad baja de un 20 a un 13.
+
+Un indicador más en que nos hemos fijado es en la calidad del código que nos lo dieron en “C” y no ha bajado en lo que programábamos. Tampoco ha aumentado debido a que las Issues que hemos corregido solo han sido del propio equipo y no externas.
+
+Codacy nos ofrece una gran cantidad de medidores que se pueden ver en el [siguiente enlace.](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/patterns/list)
+
+También vimos que en cada commit se pueden ver las Issues nuevas que se crean, y las que se solucionan, afortunadamente las creadas no han sido muy grandes. En estos commits también puedes pulsar y nos hemos fijado en que analiza si el commit cumple las convenciones.
+
+Una opción interesante es filtrar por autores, creemos que eso puede dar la oportunidad de identificar errores en personas y que estas personas puedan abandonar una mala práctica que tengan como costumbre.
+
+La Issue más común fue las triples comillas simples y que no terminasen en punto. Seguido de algunos espacios en blanco, estos espacios creemos que alguna vez si sobraban pero otras sin embargo aunque nos lo marque como Issue creemos que ayuda a la legibilidad del código y por ello no se ha corregido.
+
+Antes de juntar nuestro módulo con el de los compañeros se llevaron a cabo dos refactorizaciones con el fin de dejar nuestro código más limpio y entendible para el resto. Para llevar a cabo la primera refactorización se fue filtrando por autores para subsanar los errores pertenecientes a nuestro equipo, con esta primera refactorización se eliminaron 31 Issues, entre ellas la complejidad del método mencionado, pero salieron 19 más esto fue debido a que el eliminar un mal olor hizo que saltara otro (el fallo era cambiar las triples comas simples <‘> por comas dobles <“> y una vez solucionado saltó la Issue de que estos comentarios deben acabar por punto, símbolo de interrogación o de exclamación).
+
+Por lo que se decidió esperar algunos commits que aun quedaban para si en el caso de que se introdujeran nuevas issues arreglarlas juntos a los introducidos con la anterior refactorización. En esta última refactorización se arreglaron 23 Issues y no se introdujo ninguna nueva.
+
+A partir de estas refactorizaciones usamos como indicador también las nuevas issues creadas en cada commit para corregirlas rápidamente.
+
+En los siguientes links se pueden ver las Issues corregidas de la primera refactorización y de la segunda:
+* Link del primer commit que corresponde a la [primera refactorización.](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/commit?bid=21044692&cid=525174947#fixedIssuesView)
  
-En Codacy la rama principal elegida es develop, aunque se pueden ver algunas más.
+* Link del segundo commit que corresponde a la [segunda refactorización.](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/commit?bid=21044692&cid=525238812) 
 
-Codacy nos ofrece una gran cantidad de medidores que se pueden ver en [este enlace](https://app.codacy.com/gh/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/patterns/list).
+Por último, viendo que el build se hacía correctamente, que el coverage era lo suficientemente alto (81%), con las issues de codacy mejoradas, se estimó que se estaba en una buena condición para hacer la release y actualizar master. Pese a que Codacy no hiciera el check correcto (debido a que se metieran muchas nuevas issues), sin embargo, mergeamos a máster por considerarlo correcto ya que la refactorización se ha llevado a cabo ya en develop, pensamos que un problema puede ser que al mergear con máster tan tarde el check haya fallado por meter una gran cantidad de issues nuevas de golpe en lugar de poco a poco.
 
 
 ## **Gestión de liberaciones, despliegue y entregas**
