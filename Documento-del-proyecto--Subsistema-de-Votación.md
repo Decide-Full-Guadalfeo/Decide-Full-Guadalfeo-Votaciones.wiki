@@ -59,7 +59,7 @@ A continuación, después de explicar todos los cambio e incrementos que hemos r
 
 La integración con el subsistema “Decide-Full-Guadalfeo-Cabina” ha estado influenciada por nuestra interpretación también, han tenido que modificar el modelo del voto para poder almacenar la información de las opciones seleccionadas en las votaciones, además de toda la información que le solicitamos, en un diccionario con los valores encriptados, y por nuestra parte tuvimos que adaptar los métodos: tally y do_postproc.
 
-Y por último nos hemos integrado con “Decide-Full-Visualizacion”, como hemos trabajado en el recuento de votos también, nos pidieron modificar en archivo JSON que se pasa con los datos de las votaciones al módulo de “Postproc”, módulo con el cual ellos también han trabajado, añadiendo todos los datos que ellos nos solicitaron.
+Y por último nos hemos integrado con “Decide-Full-Guadalfeo-Visualizacion”, como hemos trabajado en el recuento de votos también, nos pidieron modificar en archivo JSON que se pasa con los datos de las votaciones al módulo de “Postproc”, módulo con el cual ellos también han trabajado, añadiendo todos los datos que ellos nos solicitaron.
 
 ## **Visión global del proceso de desarrollo**
 
