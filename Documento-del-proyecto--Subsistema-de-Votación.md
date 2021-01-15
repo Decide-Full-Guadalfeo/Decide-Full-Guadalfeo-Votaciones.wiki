@@ -437,11 +437,12 @@ A continuación, la persona asignada creará una rama a partir de la rama "devel
 
 Una vez creada la rama, se cambia en local a dicha rama para implementar el cambio. Para cambiar de rama se utiliza el siguiente comando:
 
-`git switch fix/editarVotacionesEmpezada'
+`git switch fix/editarVotacionesEmpezada`
 
 Antes de implementar el cambio se comprueba el fallo replicando los pasos indicados en la incidencia. Para el despliegue en local se ejecutan los siguientes comandos:
 
 ![image](https://user-images.githubusercontent.com/56033886/104708218-b35fcc00-571d-11eb-98b4-9b1541c209ba.png)
+
 Para implementar dicho cambio se utilizará la herramienta Visual Studio Code. En este caso habría que modificar el fichero models.py de Voting.
 
 ![image](https://user-images.githubusercontent.com/56033886/104708275-c8d4f600-571d-11eb-8d4e-ac438465ec19.png)
@@ -455,9 +456,9 @@ Para ejecutar los test, se utilizará el siguiente comando:
 `./manage.py test voting --exe`
 
 Una vez probado que funciona correctamente subimos nuestros cambios con los siguientes comandos:
-`git add . 
-git commit -m “fix: Solucionado edición de una votación empezada”
-git push`
+`git add .` 
+`git commit -m “fix: Solucionado edición de una votación empezada”`
+`git push`
 
 A continuación crea una “pull request” con los cambios que ha realizado y moverá la incidencia de “In progress” a “Done”. Esta pull request deberá ser revisada por la persona indicada en la incidencia. Si todo está correcto, esta persona hace el merge a la rama develop y cerrará la incidencia, en caso contrario deberá mover la incidencia de nuevo a “In progress”. En este caso, todo está correcto por lo que se hace el merge a develop y se cierra la incidencia.
 
