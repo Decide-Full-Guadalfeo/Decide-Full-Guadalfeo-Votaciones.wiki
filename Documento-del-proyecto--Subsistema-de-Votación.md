@@ -2,7 +2,7 @@
 ***
 
 ## **1.Resumen ejecutivo**
-La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide y la integración contin, el cual es un sistema con fines educativos para realización de votaciones online. El proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos cómo realizar una buena gestión de incidencias y de código fuente.
+La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide y la integración continua a lo largo de la construccion del proyecto, el cual es un sistema con fines educativos para realización de votaciones online. El proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos cómo realizar una buena gestión de incidencias y de código fuente.
 
 En concreto nosotros hemos desarrollado uno de los subsistemas que forma el sistema Decide, de los cuales se habla más adelante en la sección Descripción del Sistema, en nuestro caso ese subsistema es Votaciones. Los cambios que se han implementados son interpretación nuestra del Pliego de Condiciones, dichos cambios se explican en profundidad en la sección Descripción del sistema al igual que la explicación de los diferentes módulos de Decide. Algunos cambios que se han realizado es la creación de dos tipos de votaciones diferentes, primarias y generales, entre otros, así como la creación de una API para poder crear dichas votaciones. 
 
