@@ -423,7 +423,7 @@ Esta política de nombrado se aplicará a las ramas de release que se creen desd
 Rellenar
 
 ## **Conclusión y trabajo futuro**
-Durante este trabajo lo primero a destacar es un uso eficaz de GitHub. En primer lugar, lo más destacable es lo eficaz del uso de github a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
+Durante este trabajo lo primero a destacar es un uso eficaz de Git. En primer lugar, lo más destacable es lo eficaz del uso de git a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
 
 También, aunque al principio nos ralentizaba el escribir una issue siguiendo una convención definida y ha habido algunos fallos, pronto nos acostumbramos y creemos que esto ayuda a tener una mejor trazabilidad y sobre todo al mirar retrospectivamente lo hecho.
 
@@ -440,7 +440,7 @@ En cuanto al trabajo en nuestro equipo ha sido muy fluido, con un reparto equita
 
 Como posibles mejoras del programa se incluyen las siguientes:
 
-1.	Una url más acertadas para las APIS.
+1.	Una URL más acertadas para las APIS.
 2.	Usar un método Delete para las primarias en lugar de pasar una acción por el body en APIS.
 3.	Hay funciones que que comparten código en un lugar y otros, se podría crear una función común.
 4.	Se podría añadir una función que borren las votaciones generales para dejar el programa limpio una vez celebradas.
