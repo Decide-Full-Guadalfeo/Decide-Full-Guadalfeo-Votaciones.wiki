@@ -163,7 +163,6 @@ Por último, para el que solo quisiera desplegar decide en su máquina y no quie
 * 	Luego, `cd Decide-Full-Guadalfeo-General` y entramos en la carpeta docker con `cd Docker`
 * 	Finalmente, dentro de la carpeta hacemos `docker-compose up`
 
-También se podría desplegar en una máquina virtual con Vagrant siguiendo los mismos pasos que antes pero entrando en la carpeta vagrant en vez de en docker y haciendo `vagrant up` una vez dentro para lanzar la aplicación.
 
 
 
