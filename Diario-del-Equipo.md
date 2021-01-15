@@ -61,7 +61,7 @@
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-07-01: Revisión de las tareas asignadas para el M2
-  * Acuerdo 2020-06-02: Reparto de tareas referentes a la wiki del repositorio
+  * Acuerdo 2020-07-02: Reparto de tareas referentes a la wiki del repositorio
 ## ACTA 2021-01
 * Fecha: 05/01/2021
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
