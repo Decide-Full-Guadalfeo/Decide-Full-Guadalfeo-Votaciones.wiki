@@ -23,10 +23,9 @@ Rellenar
 
 ## **Descripción del sistema**
 
-Decide es un sistema de votación electrónica cuyo fin es educativo orientado al mundo universitario, su uso está pensado para facilitar las elecciones de delegados de los centros, los delegados de  curso y los candidatos a la delegación de alumnos.  Es un sistema básico de votación cuyo voto es secreto y seguro criptográficamente, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos.
+Decide es un sistema de votación electrónica cuyo fin es educativo orientado al mundo universitario, su uso está pensado para facilitar las elecciones de delegados de los centros, los delegados de  curso y los candidatos a la delegación de alumnos.  Es un sistema básico de votación cuyo voto es secreto y seguro criptográficamente, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos. Además es de software libre cuyo código base se puede encontrar en el repositorio https://github.com/wadobo/decide, donde se nos ofrece una implementación de referencia 
 
-Es un sistema de software libre, cuyo código se puede encontrar en  https://github.com/wadobo/decide, este sistema aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web.
-Decide está compuesto por 8 módulos independientes, estos no dependen de un lenguaje de programación concreto, y están conectados mediante APIs. Como consecuencia del uso de APIs permite la distribución de la carga en diferentes máquinas y por ende facilitar la realización de una tarea concreta. 
+Este sistema lo componen 8 módulos independientes como se ha mencionado antes, de los cuales ninguno tiene dependencia de lenguaje de programación con los demás, pero están conectados entre sí mediante el uso de APIs. Como consecuencia del uso de APIs permite la distribución de la carga en diferentes máquinas y por ende facilitar la realización de una tarea concreta. 
 
 ![Distribución de Decide](https://camo.githubusercontent.com/be57fd0bc7ac24c339a46857620168e278db3b975002022217298c1b7bdc91a6/68747470733a2f2f692e6962622e636f2f6d3633484b58642f436170747572612e706e67)
 
