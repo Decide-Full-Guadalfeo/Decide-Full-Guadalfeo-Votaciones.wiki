@@ -456,6 +456,7 @@ Para ejecutar los test, se utilizará el siguiente comando:
 `./manage.py test voting --exe`
 
 Una vez probado que funciona correctamente subimos nuestros cambios con los siguientes comandos:
+
 `git add .` 
 
 `git commit -m “fix: Solucionado edición de una votación empezada”`
