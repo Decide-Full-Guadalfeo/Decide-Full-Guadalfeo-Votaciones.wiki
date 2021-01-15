@@ -17,7 +17,8 @@ Rellenar
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 287 | 120 | 4840 | 48 | 55 | |
 
-_NOTAS ACLARATORIAS_
+_NOTAS ACLARATORIAS_:
+
   *_1_: El número de commits es tan elevado debido a lo diversos intentos de despliegue en Heroku. 
   *_2_: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
   *_3_: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
