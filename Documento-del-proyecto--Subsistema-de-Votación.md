@@ -2,9 +2,11 @@
 ***
 
 ## **1.Resumen ejecutivo**
-La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide, el cual es un sistema con fines educativos, el proyecto en concreto intenta acercar al alumno la experiencia de como será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos como realizar una buena gestión de incidencias y de código fuente.
+La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide, el cual es un sistema con fines educativos, el proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos como realizar una buena gestión de incidencias y de código fuente.
 
-En concreto nosotros hemos desarrollado uno de los subsistemas que forma el sistema Decide, de los cuales se habla mas adelante en la sección Descripción del Sistema, en nuestro caso ese subsistema es Votaciones. Los cambios que se han implementados son interpretación nuestra del Pliego de Condiciones, dichos cambios se explican en profundidad en la sección Descripción del sistema al igual que la explicación de los diferentes módulos de Decide. Algunos cambios que se han realizado es la creación de dos tipos de votaciones diferentes, primarias y generales, entre otros, así como la creación de una API para poder crearlas. 
+En concreto nosotros hemos desarrollado uno de los subsistemas que forma el sistema Decide, de los cuales se habla más adelante en la sección Descripción del Sistema, en nuestro caso ese subsistema es Votaciones. Los cambios que se han implementados son interpretación nuestra del Pliego de Condiciones, dichos cambios se explican en profundidad en la sección Descripción del sistema al igual que la explicación de los diferentes módulos de Decide. Algunos cambios que se han realizado es la creación de dos tipos de votaciones diferentes, primarias y generales, entre otros, así como la creación de una API para poder crear dichas votaciones. 
+
+Otro punto que destacar son las tecnologías que hemos utilizado para desarrollar el proyecto, de estas se habla mas en profundidad en la sección Entorno de desarrollo, pero se ha utilizado las tecnologías con las que originariamente fue creado Decide. A parte hemos utilizado las herramientas de Travis, Codacy y Heroku. 
 
 ### **1.1 Indicadores del proyecto**
 
