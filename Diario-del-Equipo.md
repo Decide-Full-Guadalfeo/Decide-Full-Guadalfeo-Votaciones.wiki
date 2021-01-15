@@ -13,11 +13,11 @@
 * [Perejón Barrios, Francisco José](https://github.com/fraperbar)
 * [Romero Rioja, Fernando](https://github.com/ferromrio)
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
+* Total de reuniones: 10
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: TRV
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: 7
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
 (usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
