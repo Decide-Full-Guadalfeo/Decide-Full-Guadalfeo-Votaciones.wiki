@@ -109,9 +109,9 @@ A continuación, se integrarán los cambios de develop a la rama master donde se
 
 En nuestro equipo de desarrollo se han utilizado diversos entornos de desarrollo, los cuales se exponen a continuación:
 * 	Por un lado, uno de los miembros del equipo trabaja con WSL (Windows Subsystem for Linux), utilizando una variable virtual que tiene la versión 3.6.9 de Python, utilizando Visual Studio Code para programar.
-* 	Después hay otra persona que utiliza una máquina virtual en VirtualBox 6.1 con Ubuntu 20.04, utilizando también Python en su versión 3.6.9 y Visual Studio Code para la programación.
-* 	Luego, otra persona usa también VirtualBox 6.1, pero en este caso utiliza una máquina virtual con Ubuntu 20.04 live server, utilizando también Python 3.6.9 y Visual Studio Code para programar.
-* 	Por otro lado, hay 2 personas que utilizan Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.6.9 de Python y Visual Studio Code para programar.
+* 	Después hay otra persona que utiliza una máquina virtual en VirtualBox 6.1 con Ubuntu 20.04, utilizando también Python en su versión 3.8.5 y Visual Studio Code para la programación.
+* 	Luego, otra persona usa también VirtualBox 6.1, pero en este caso utiliza una máquina virtual con Ubuntu 20.04 live server, utilizando también Python 3.8.5 y Visual Studio Code para programar.
+* 	Por otro lado, hay 2 personas que utilizan Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.5 de Python y Visual Studio Code para programar.
 * 	Finalmente, hay otra persona que utiliza Ubuntu 18.04 de forma nativa y que usa también Python en su versión de 3.6.9 y Visual Studio Code para la parte de programación.
 
 Por otro lado, cada miembro del equipo de desarrollo ha utilizado los entornos virtuales de Python para desplegar la aplicación en local y tener todas las dependencias instaladas sin que estas afecten al sistema en el que se vaya a realizar el despliegue. Estas dependencias son: 
