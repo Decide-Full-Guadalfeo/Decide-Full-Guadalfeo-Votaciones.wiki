@@ -9,13 +9,13 @@ Rellenar
 
 | **Miembros del equipo** | **Horas** | **Commits** | **LoC** | **Tests** | **Issues** | **Incremento** |
 | --------------------| ----- | ------ | --- | ----- | ------ | ---------- |
-| [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)  | HH | XX | YY| ZZ | II | Descripción breve|
-| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | HH | XX | YY| ZZ | II | Descripción breve|
-| [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | HH | XX | YY| ZZ | II | Descripción breve|
-| [García Cerrada, Javier](https://github.com/JavierGarCe)  | HH | XX | YY| ZZ | II | Descripción breve|
-| [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | HH | XX | YY| ZZ | II | Descripción breve|
-| [Romero Rioja, Fernando](https://github.com/ferromrio)  | HH | XX | YY| ZZ | II | Descripción breve|
-| **TOTAL**  | HH | XX | YY| ZZ | II | Descripción breve|
+| [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)  | 44 | 13 | 823 | 08 | 08 | Creación de la entidad Candidatura |
+| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | 56 | 35<sup>1</sup> | 889 | 07 | 12 | Realización del método do_postproc y actualización automática de candidaturas|
+| [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | 45 | 13<sup>2</sup> | 924 | 08 | 07 | Realización del método tally y adaptación API votaciones|
+| [García Cerrada, Javier](https://github.com/JavierGarCe)  | 53 | 19 | 1036 | 10<sup>3</sup> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
+| [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sup>4</sup> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
+| [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
+| **TOTAL**  | 287 | 120 | 4840 | 48 | 55 | |
 
 
 ### **Integración con otros equipos**
