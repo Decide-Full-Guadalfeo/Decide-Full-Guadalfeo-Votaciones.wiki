@@ -43,8 +43,8 @@
 * Fecha: 14/11/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
-  * Acuerdo 2020-03-01: Discusión sobre las política de ramas, mensajes de commit y pull-requests
-  * Acuerdo 2020-03-02: Reparto de tareas relativas a la configuración del repositorio
+  * Acuerdo 2020-04-01: Discusión sobre las política de ramas, mensajes de commit y pull-requests
+  * Acuerdo 2020-04-02: Reparto de tareas relativas a la configuración del repositorio
 ## ACTA 2020-05
 * Fecha: 25/11/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
