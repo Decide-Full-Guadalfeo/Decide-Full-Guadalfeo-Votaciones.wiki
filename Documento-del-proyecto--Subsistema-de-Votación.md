@@ -17,6 +17,12 @@ Rellenar
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 287 | 120 | 4840 | 48 | 55 | |
 
+_NOTAS ACLARATORIAS_
+  *_1_: El número de commits es tan elevado debido a lo diversos intentos de despliegue en Heroku. 
+  *_2_: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
+  *_3_: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
+  *_4_: Al igual que en el caso de la nota aclaratoria _1_ el número de commits es tan elevado debido a la solución de los errores de las builds en Travis
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -26,7 +32,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### **1.2 Integración con otros equipos**
-Rellenar
+ *[Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion):
+ *[Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina):
+ *[Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion):
 
 ## **2. Descripción del sistema**
 
