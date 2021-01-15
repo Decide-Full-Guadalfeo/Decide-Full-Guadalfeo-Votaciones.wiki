@@ -1,11 +1,11 @@
 #  **Apartados del documento**
 ***
 
-## **Resumen ejecutivo**
+## **1.Resumen ejecutivo**
 ***
 
 Rellenar
-### **Indicadores del proyecto**
+### **1.1 Indicadores del proyecto**
 
 | **Miembros del equipo** | **Horas** | **Commits** | **LoC** | **Tests** | **Issues** | **Incremento** |
 | --------------------| ----- | ------ | --- | ----- | ------ | ---------- |
@@ -25,10 +25,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-### **Integración con otros equipos**
+### **1.2 Integración con otros equipos**
 Rellenar
 
-## **Descripción del sistema**
+## **2. Descripción del sistema**
 
 Decide es un sistema de votación electrónica cuyo fin es educativo orientado al mundo universitario, su uso está pensado para facilitar las elecciones de delegados de los centros, los delegados de  curso y los candidatos a la delegación de alumnos.  Es un sistema básico de votación cuyo voto es secreto y seguro criptográficamente, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos. Además es de software libre cuyo código base se puede encontrar en el repositorio https://github.com/wadobo/decide, donde se nos ofrece una implementación de referencia 
 
@@ -67,7 +67,7 @@ La integración con el subsistema “Decide-Full-Guadalfeo-Cabina” ha estado i
 
 Y por último nos hemos integrado con “Decide-Full-Guadalfeo-Visualizacion”, como hemos trabajado en el recuento de votos también, nos pidieron modificar en archivo JSON que se pasa con los datos de las votaciones al módulo de “Postproc”, módulo con el cual ellos también han trabajado, añadiendo todos los datos que ellos nos solicitaron.
 
-## **Visión global del proceso de desarrollo**
+## **3. Visión global del proceso de desarrollo**
 
 En este apartado daremos una visión global de los distintos procesos que se han seguido durante el desarrollo de todo el proyecto.
 
@@ -111,7 +111,7 @@ Deberemos asociar una release a la rama master para tener el historial de versio
 
 A continuación, se integrarán los cambios de develop a la rama master donde se volverán a realizar otra vez las coberturas tanto de Travis como de Codacy y se deberá incluir también el despliegue automatizado con Heroku, para que cuando terminen sin ningún fallo se consiga desplegar correctamente.
 
-## **Entorno de desarrollo**
+## **4. Entorno de desarrollo**
 
 En nuestro equipo de desarrollo se han utilizado diversos entornos de desarrollo, los cuales se exponen a continuación:
 * 	Por un lado, uno de los miembros del equipo trabaja con WSL (Windows Subsystem for Linux), utilizando una variable virtual que tiene la versión 3.6.9 de Python, utilizando Visual Studio Code para programar.
@@ -172,8 +172,8 @@ Por último, para el que solo quisiera desplegar decide en su máquina y no quie
 
 
 
-## **Gestión de incidencias**
-## **Gestión de incidencias internas**
+## **5. Gestión de incidencias**
+## **5.1 Gestión de incidencias internas**
 El **proceso de gestión de las incidencias internas** es el siguiente:cuando se cree una incidencia, esta deberá ser añadida al proyecto de nuestro repositorio en Github para que esté en el tablero Kanban del mismo, por lo que al crearla automáticamente estará en el estado “To do”. Luego, una vez la persona encargada de resolverla se ponga a ello, moverá la incidencia a la columna “In progress”, que refleja el nuevo estado de la incidencia. Finalmente, en caso de que termine la issue, la persona encargada de resolverla la moverá a la columna “Done”, y luego la persona encargada de revisar su trabajo velará por que la incidencia esté correctamente resuelta. En caso de que lo esté, el revisor o revisora mergeará los nuevos cambios si fuera necesario y cerrará la incidencia. Si no lo estuviera, la volvería a marcar como “In progress” y el encargado de hacerla tendría que repetir el proceso. Lo mismo ocurriría si se hubiese cerrado la incidencia de forma prematura, se reabriría y se volvería a poner en “In progress” y se seguiría el mismo procedimiento de antes.
 
 Para redactar una incidencia, se sigue esta **plantilla** general, que se detallará luego más abajo:
@@ -205,13 +205,13 @@ A continuación, se describirá en qué consiste cada tipo de incidencia y cómo
 
 * 	Por último, las incidencias con la etiqueta **Deployment**, que son aquellas relacionadas con el despliegue de la página en la web, en nuestro caso en una app de Heroku. La creación de este tipo de incidencias también sigue el mismo procedimiento que las incidencias con la etiqueta “Feature”. Un ejemplo de esto sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/18 
 
-## **Gestión de incidencias externas**
+## **5.2 Gestión de incidencias externas**
 En el caso de las incidencias externas, se seguirá un procedimiento muy parecido al de las incidencias internas. Distinguiremos 2 tipos de incidencias externas, las que nos hagan **desde otros módulos** o las que nos hagan un **interesado** que no esté directamente implicado en el desarrollo del proyecto, como puede ser nuestro tutor. En el primer caso, nuestro grupo se ha organizado de tal forma que cada subgrupo tiene 2 representantes y es ahí donde se realizan las comunicaciones de un nivel más alto. Entonces, es ahí de donde se sacan los problemas que va teniendo cada grupo y estos son transmitidos por los representantes al equipo encargado de resolverlo. Una vez puestos en conocimiento, se crea la incidencia de la misma forma que hemos visto anteriormente, con la diferencia de que en el título se incluiría una mención al módulo que solicitó la incidencia, por ejemplo “Incidencia-Autenticación: título explicativo” y también se explicaría en la descripción de la incidencia. Un ejemplo de esto sería: https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/55
  
 Finalmente tenemos las incidencias externas que nos pongan otros interesados, en este caso el grupo tendría que analizar primero a qué parte del proyecto hace referencia la nueva incidencia y ver quién puede tener más experiencia en esa parte, y a partir de ahí designar a una persona que se encargue de arreglarla y otro la supervise, como se ha hecho hasta ahora, o si es más compleja designar a varias personas que colaboren entre sí y si fuera necesario crear incidencias internas más pequeñas que luego serían resueltas y el resultado del mergeo de estas sería revisado por el grupo en conjunto. El título para estas incidencias sería del estilo "Incidencia-Interesado: título explicativo".
 
 
-## **Gestión del código fuente**
+## **6. Gestión del código fuente**
 
 ### **Estructura de la organización**
 Para la gestión del código fuente, al estar en un proyecto full, estamos usando una [organización](https://github.com/Decide-Full-Guadalfeo) en GitHub en la que hay un repositorio para cada equipo más un repositorio general.
@@ -222,7 +222,7 @@ Por otro lado, en el repositorio general, se irá subiendo el código de los equ
 
 Para la entrega del M3 todos los equipos deberán tener en sus respectivas ramas sus incrementos y se hará una reunión grupal para realizar la integración.
 
-### **Política de ramas**
+### **6.1 Política de ramas**
 En nuestro repositorio, estamos usando una política de ramas basada en GitFlow puesto que ya estamos habituados a ellas de asignaturas previas y consideramos que nos facilita la gestión de las ramas y optimiza el flujo de trabajo. 
 
 Por tanto, podemos distinguir dos ramas principales:
@@ -261,7 +261,7 @@ Cuando esto ocurra, deberemos hacer uso de las ramas de hotfix. Como es lógico,
 
 Una vez que se resuelva el bug, la rama de hotfix deberá devolverse a master, pero también a develop puesto que allí también se encontrará el fallo y no queremos que se reintroduzca en el siguiente lanzamiento. 
 
-### **Commits**
+### **6.2 Commits**
 
 Cuando debamos realizar una tarea que implique código, deberemos usar los commits para organizar los cambios que se suben. Además, si se siguen un formato concreto como vamos a indicar a continuación, podemos obtener mucha información en GitHub que será de utilidad.
 
@@ -295,7 +295,7 @@ Y podemos ver que gracias a poner la issue a la que referencia el commit, si ent
 
 ![imagen](https://user-images.githubusercontent.com/56033783/104608238-f3717100-5681-11eb-83dc-6bbb6895d45d.png)
 
-### **Pull requests**
+### **6.3 Pull requests**
 
 Como hemos explicado en la estrategia de ramas, cada miembro del equipo de desarrollo cuando tenga asignada una tarea se creará una rama de feature para realizarla.
 
@@ -322,7 +322,7 @@ En el caso de que el merge no sea trivial y haya que resolver conflictos, será 
 Por otra parte, para las ramas de fix el enfoque será muy parecido, se pedirá una pull-request de dicha rama a develop pero el revisor en este caso será aquel miembro que redactara la incidencia asociada.
 
 
-## **Gestión de la construcción e integración continua**
+## **7. Gestión de la construcción e integración continua**
 Hemos usado la técnica de integración continúa vista en la asignatura y cuya idea la tuvo Martin Fowler. Esta técnica se ha tenido que adaptar a la asignatura debido a ser un proyecto de menor alcance.
 
 El contexto del proyecto es el siguiente: cuatro subequipos con un único repositorio de código general (Decide-Full-Guadalfeo-General) y cada equipo luego con su propio repositorio, Decide-Full-Guadalfeo-Votación en nuestro caso.
@@ -378,7 +378,7 @@ En los siguientes links se pueden ver las Issues corregidas de la primera refact
 Por último, viendo que el build se hacía correctamente, que el coverage era lo suficientemente alto (81%), con las issues de codacy mejoradas, se estimó que se estaba en una buena condición para hacer la release y actualizar master. Pese a que Codacy no hiciera el check correcto (debido a que se metieran muchas nuevas issues), sin embargo, mergeamos a máster por considerarlo correcto ya que la refactorización se ha llevado a cabo ya en develop, pensamos que un problema puede ser que al mergear con máster tan tarde el check haya fallado por meter una gran cantidad de issues nuevas de golpe en lugar de poco a poco.
 
 
-## **Gestión de liberaciones, despliegue y entregas**
+## **8. Gestión de liberaciones, despliegue y entregas**
 
 Estos procesos se definen con el objetivo de que tengamos una guía concreta que seguir en el momento que nos sea necesario, en la que se contemplan todos los aspectos oportunos y nos permita obtener el mejor rendimiento y la mejor calidad posible.
 
@@ -475,7 +475,7 @@ A continuación crea una “pull request” con los cambios que ha realizado y m
 
 ![image](https://user-images.githubusercontent.com/56033886/104708343-df7b4d00-571d-11eb-8734-c090a62c25d7.png)
 
-## **Conclusión y trabajo futuro**
+## **9. Conclusión y trabajo futuro**
 Durante este trabajo lo primero a destacar es un uso eficaz de Git. En primer lugar, lo más destacable es lo eficaz del uso de git a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
 
 También, aunque al principio nos ralentizaba el escribir una issue siguiendo una convención definida y ha habido algunos fallos, pronto nos acostumbramos y creemos que esto ayuda a tener una mejor trazabilidad y sobre todo al mirar retrospectivamente lo hecho.
