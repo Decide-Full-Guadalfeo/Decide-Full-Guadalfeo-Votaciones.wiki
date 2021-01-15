@@ -19,10 +19,10 @@ Rellenar
 
 _NOTAS ACLARATORIAS_:
 
-  *_1_: El número de commits es tan elevado debido a lo diversos intentos de despliegue en Heroku. 
-  *_2_: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
-  *_3_: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
-  *_4_: Al igual que en el caso de la nota aclaratoria _1_ el número de commits es tan elevado debido a la solución de los errores de las builds en Travis
+  * 1: El número de commits es tan elevado debido a lo diversos intentos de despliegue en Heroku. 
+  * 2: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
+  * 3: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
+  * 4: Al igual que en el caso de la _nota aclaratoria 1_ el número de commits es tan elevado debido a la solución de los errores de las builds en Travis
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
