@@ -207,7 +207,7 @@ Finalmente tenemos las incidencias externas que nos pongan otros interesados, en
 
 ## **Gestión del código fuente**
 
-### **Estrucutra de la organización**
+### **Estructura de la organización**
 Para la gestión del código fuente, al estar en un proyecto full, estamos usando una [organización](https://github.com/Decide-Full-Guadalfeo) en GitHub en la que hay un repositorio para cada equipo más un repositorio general.
 
 Cada equipo ha trabajado en su repositorio de forma individual, aunque llevando a cabo las peticiones que se hacían a través de las reuniones generales y por las herramientas de comunicación. En estos repositorios, cada equipo ha definido su modo de trabajo.
