@@ -421,7 +421,7 @@ La nomenclatura será X.Y.Z, donde:
 Esta política de nombrado se aplicará a las ramas de release que se creen desde develop siguiendo el formato release/X.Y.Z. También se usará cuando dichas ramas se lleven a master, creando una tag en GitHub con el nombre v.X.Y.Z asociada al commit en el que se une la rama release a master.
 
 ## **Ejercicio de propuesta de cambio**
-En este apartado se explicará paso por paso el proceso que hay que llevar a cabo para realizar un cambio en el proyecto. Para ello, se analizará una propuesta real de cambio de nuestro proyecto: Uno de los miembros del equipo ha encontrado un error en las votaciones que deja editarlas aunque ya haya comenzado.
+En este apartado se explicará paso por paso el proceso que hay que llevar a cabo para realizar un cambio en el proyecto. Para ello, se analizará una [propuesta real de cambio](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/53)de nuestro proyecto: Uno de los miembros del equipo ha encontrado un error en las votaciones que deja editarlas aunque ya haya comenzado.
 
 En primer lugar, se crea la incidencia siguiendo la plantilla definida en el apartado de Gestión de incidencias. En este caso se trata de una incidencia de tipo interna y está relacionada con la resolución de un fallo por lo que la incidencia quedaría así:
 
