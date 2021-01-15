@@ -40,6 +40,7 @@ Una vez visto de forma gráfica la distribución de los módulos que componen De
 * **Store (Almacenamiento):** Se encarga de almacenar los votos cifrados de los votantes para garantizar su anonimato.
 * **Postproc (Post-procesado)**: Su función es la tratar los datos del recuento de votos y generar información útil para el usuario.
 * **Visualizer (Visualización):** Visualizador de datos, nos permite mostrar los resultados obtenidos de forma clara y sencilla.
+
 Cabe destacar que toda esta información sobre el sistema Decide ha sido obtenida de la siguiente [wiki](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md)
 
 Una vez explicado de forma general cada uno de los diferentes módulos que componen Decide, pasamos a enumerar y explicar los diferentes cambios e incrementos de funcionalidad implementados en “Votación”, como se ha mencionado anteriormente, nuestro módulo:
