@@ -213,7 +213,7 @@ Finalmente tenemos las incidencias externas que nos pongan otros interesados, en
 
 ## **6. Gestión del código fuente**
 
-### **Estructura de la organización**
+### **6.1 Estructura de la organización**
 Para la gestión del código fuente, al estar en un proyecto full, estamos usando una [organización](https://github.com/Decide-Full-Guadalfeo) en GitHub en la que hay un repositorio para cada equipo más un repositorio general.
 
 Cada equipo ha trabajado en su repositorio de forma individual, aunque llevando a cabo las peticiones que se hacían a través de las reuniones generales y por las herramientas de comunicación. En estos repositorios, cada equipo ha definido su modo de trabajo.
@@ -222,7 +222,7 @@ Por otro lado, en el repositorio general, se irá subiendo el código de los equ
 
 Para la entrega del M3 todos los equipos deberán tener en sus respectivas ramas sus incrementos y se hará una reunión grupal para realizar la integración.
 
-### **6.1 Política de ramas**
+### **6.2 Política de ramas**
 En nuestro repositorio, estamos usando una política de ramas basada en GitFlow puesto que ya estamos habituados a ellas de asignaturas previas y consideramos que nos facilita la gestión de las ramas y optimiza el flujo de trabajo. 
 
 Por tanto, podemos distinguir dos ramas principales:
@@ -261,7 +261,7 @@ Cuando esto ocurra, deberemos hacer uso de las ramas de hotfix. Como es lógico,
 
 Una vez que se resuelva el bug, la rama de hotfix deberá devolverse a master, pero también a develop puesto que allí también se encontrará el fallo y no queremos que se reintroduzca en el siguiente lanzamiento. 
 
-### **6.2 Commits**
+### **6.3 Commits**
 
 Cuando debamos realizar una tarea que implique código, deberemos usar los commits para organizar los cambios que se suben. Además, si se siguen un formato concreto como vamos a indicar a continuación, podemos obtener mucha información en GitHub que será de utilidad.
 
@@ -295,7 +295,7 @@ Y podemos ver que gracias a poner la issue a la que referencia el commit, si ent
 
 ![imagen](https://user-images.githubusercontent.com/56033783/104608238-f3717100-5681-11eb-83dc-6bbb6895d45d.png)
 
-### **6.3 Pull requests**
+### **6.4 Pull requests**
 
 Como hemos explicado en la estrategia de ramas, cada miembro del equipo de desarrollo cuando tenga asignada una tarea se creará una rama de feature para realizarla.
 
@@ -426,7 +426,7 @@ La nomenclatura será X.Y.Z, donde:
 
 Esta política de nombrado se aplicará a las ramas de release que se creen desde develop siguiendo el formato release/X.Y.Z. También se usará cuando dichas ramas se lleven a master, creando una tag en GitHub con el nombre v.X.Y.Z asociada al commit en el que se une la rama release a master.
 
-## **Ejercicio de propuesta de cambio**
+## **9. Ejercicio de propuesta de cambio**
 En este apartado se explicará paso por paso el proceso que hay que llevar a cabo para realizar un cambio en el proyecto. Para ello, se analizará una [propuesta real de cambio](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/issues/53) de nuestro proyecto: Uno de los miembros del equipo ha encontrado un error en las votaciones que deja editarlas aunque ya haya comenzado.
 
 En primer lugar, se crea la incidencia siguiendo la plantilla definida en el apartado de Gestión de incidencias. En este caso se trata de una incidencia de tipo interna y está relacionada con la resolución de un fallo por lo que la incidencia quedaría así:
@@ -475,7 +475,7 @@ A continuación crea una “pull request” con los cambios que ha realizado y m
 
 ![image](https://user-images.githubusercontent.com/56033886/104708343-df7b4d00-571d-11eb-8734-c090a62c25d7.png)
 
-## **9. Conclusión y trabajo futuro**
+## **10. Conclusión y trabajo futuro**
 Durante este trabajo lo primero a destacar es un uso eficaz de Git. En primer lugar, lo más destacable es lo eficaz del uso de git a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
 
 También, aunque al principio nos ralentizaba el escribir una issue siguiendo una convención definida y ha habido algunos fallos, pronto nos acostumbramos y creemos que esto ayuda a tener una mejor trazabilidad y sobre todo al mirar retrospectivamente lo hecho.
