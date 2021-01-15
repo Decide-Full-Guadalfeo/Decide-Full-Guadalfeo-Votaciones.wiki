@@ -2,7 +2,7 @@
 ***
 
 ## **1.Resumen ejecutivo**
-***
+La finalidad de este proyecto es la mejor y/o ampliación funcional del sistema Decide, en concreto este grupo se va a centrar en desarrollar el módulo de votación 
 
 Rellenar
 ### **1.1 Indicadores del proyecto**
@@ -17,7 +17,7 @@ Rellenar
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 291 | 121 | 4851 | 48 | 56 | |
 
-_NOTAS ACLARATORIAS_:
+**_NOTAS ACLARATORIAS_:**
 
   * 1: El número de commits es tan elevado debido a lo diversos intentos de despliegue en Heroku. 
   * 2: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
@@ -33,9 +33,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### **1.2 Integración con otros equipos**
- * [Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion):
- * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina):
- * [Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion):
+Vamos a mencionar a todos los equipos con los cuales hemos realizado la integración y explicar de forma breve en que ha consistido la integración, en el apartado de Descripción del sistema se explica mas en profundidad:
+ * [Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion): Hemos realizado una petición para que los usuarios puedan seleccionar la candidatura a la que pertenecen.
+ * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina): Han tenido tenido que modificar el modelo del voto para poder almacenar la información que las preguntas de las votaciones.
+ * [Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion): Nos pidieron datos nuevos, tuvimos que actualizar el archivo JSON que se pasa al módulo de "Postporc" con los datos solicitados. 
 
 ## **2. Descripción del sistema**
 
