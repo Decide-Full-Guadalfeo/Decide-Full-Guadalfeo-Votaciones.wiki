@@ -139,7 +139,7 @@ Estas dependencias, aparte de permitirnos desplegar en local y programar, tambi�
 
 A continuación, se exponen los pasos que se deben seguir para la instalación del sistema y desplegarlo en nuestra máquina local:
 
-Para realizar estos pasos, es necesario tener instalado git, postgres, Python 3.6.9.
+Para realizar estos pasos, es necesario tener instalado git, postgres, Python 3.6.9 y tener un archivo local_settings.py.
 
 * 	Primero, para obtener el proyecto en nuestro equipo hacemos ` git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General.git`
 * 	Luego, en la misma carpeta en la que tengamos el repositorio, hacemos ` python3 -m venv nombredelentorno` para crear nuestro entorno virtual.
@@ -155,7 +155,7 @@ Para realizar estos pasos, es necesario tener instalado git, postgres, Python 3.
 1. 	`./manage.py createsuperuser`, que iniciará el proceso para crearnos un superusuario en la aplicación y poder acceder a la parte de administración de django. Rellenamos los campos que nos pide. 
 1. 	`./manage.py runserver` para lanzar la aplicación, a la cual podremos acceder en http://localhost:8000, y ya tendríamos corriendo decide, solo haría falta ejecutar este comando cada vez que queramos arrancar la aplicación.
 
-Por último, para el que solo quisiera desplegar decide en su máquina y no quiera tocar nada del código, puede optar por usar Docker y seguir los siguientes pasos:
+Por último, para el que solo quisiera desplegar decide en su máquina y no quiera tocar nada del código,(aunque hará falta también un archivo local_settings.py) puede optar por usar Docker y seguir los siguientes pasos:
 
 * 	Hacemos ` git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General.git` para obtener el proyecto.
 * 	Luego, `cd Decide-Full-Guadalfeo-General` y entramos en la carpeta docker con “cd Docker`
