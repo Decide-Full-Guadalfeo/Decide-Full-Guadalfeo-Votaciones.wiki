@@ -457,7 +457,9 @@ Para ejecutar los test, se utilizará el siguiente comando:
 
 Una vez probado que funciona correctamente subimos nuestros cambios con los siguientes comandos:
 `git add .` 
+
 `git commit -m “fix: Solucionado edición de una votación empezada”`
+
 `git push`
 
 A continuación crea una “pull request” con los cambios que ha realizado y moverá la incidencia de “In progress” a “Done”. Esta pull request deberá ser revisada por la persona indicada en la incidencia. Si todo está correcto, esta persona hace el merge a la rama develop y cerrará la incidencia, en caso contrario deberá mover la incidencia de nuevo a “In progress”. En este caso, todo está correcto por lo que se hace el merge a develop y se cierra la incidencia.
