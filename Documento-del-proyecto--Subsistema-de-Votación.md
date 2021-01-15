@@ -33,9 +33,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### **1.2 Integración con otros equipos**
- *[Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion):
- *[Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina):
- *[Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion):
+ * [Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion):
+ * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina):
+ * [Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion):
 
 ## **2. Descripción del sistema**
 
