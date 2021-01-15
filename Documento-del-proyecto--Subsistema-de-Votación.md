@@ -160,7 +160,7 @@ Para realizar estos pasos, es necesario tener instalado git, postgres, Python 3.
 Por último, para el que solo quisiera desplegar decide en su máquina y no quiera tocar nada del código, puede optar por usar Docker y seguir los siguientes pasos:
 
 * 	Hacemos ` git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General.git` para obtener el proyecto.
-* 	Luego, `cd Decide-Full-Guadalfeo-General` y entramos en la carpeta docker con “cd Docker`
+* 	Luego, `cd Decide-Full-Guadalfeo-General` y entramos en la carpeta docker con `cd Docker`
 * 	Finalmente, dentro de la carpeta hacemos `docker-compose up`
 
 También se podría desplegar en una máquina virtual con Vagrant siguiendo los mismos pasos que antes pero entrando en la carpeta vagrant en vez de en docker y haciendo `vagrant up` una vez dentro para lanzar la aplicación.
