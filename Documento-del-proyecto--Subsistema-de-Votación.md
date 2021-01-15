@@ -420,8 +420,50 @@ La nomenclatura será X.Y.Z, donde:
 
 Esta política de nombrado se aplicará a las ramas de release que se creen desde develop siguiendo el formato release/X.Y.Z. También se usará cuando dichas ramas se lleven a master, creando una tag en GitHub con el nombre v.X.Y.Z asociada al commit en el que se une la rama release a master.
 
-## **Ejercicios de propuestas de cambio**
-Rellenar
+## **Ejercicio de propuesta de cambio**
+En este apartado se explicará paso por paso el proceso que hay que llevar a cabo para realizar un cambio en el proyecto. Para ello, se analizará una propuesta real de cambio de nuestro proyecto: Uno de los miembros del equipo ha encontrado un error en las votaciones que deja editarlas aunque ya haya comenzado.
+
+En primer lugar, se crea la incidencia siguiendo la plantilla definida en el apartado de Gestión de incidencias. En este caso se trata de una incidencia de tipo interna y está relacionada con la resolución de un fallo por lo que la incidencia quedaría así:
+
+![image](https://user-images.githubusercontent.com/56033886/104708001-70055d80-571d-11eb-8cac-a30644318f67.png)
+
+Una vez creada la incidencia, esta se encontrará automáticamente en el estado "To do" en el tablero Kanban del proyecto. Cuando la persona asignada comience a trabajar en ella tendrá que moverla a la columna "In progress".
+
+![image](https://user-images.githubusercontent.com/56033886/104708085-88757800-571d-11eb-82c2-be56b55c8bf3.png)
+
+A continuación, la persona asignada creará una rama a partir de la rama "develop" para trabajar nombrándola como se establece en la Gestión del código fuente.
+
+![image](https://user-images.githubusercontent.com/56033886/104708189-a93dcd80-571d-11eb-9b7d-ff91086a3fa7.png)
+
+Una vez creada la rama, se cambia en local a dicha rama para implementar el cambio. Para cambiar de rama se utiliza el siguiente comando:
+
+`git switch fix/editarVotacionesEmpezada'
+
+Antes de implementar el cambio se comprueba el fallo replicando los pasos indicados en la incidencia. Para el despliegue en local se ejecutan los siguientes comandos:
+
+![image](https://user-images.githubusercontent.com/56033886/104708218-b35fcc00-571d-11eb-98b4-9b1541c209ba.png)
+Para implementar dicho cambio se utilizará la herramienta Visual Studio Code. En este caso habría que modificar el fichero models.py de Voting.
+
+![image](https://user-images.githubusercontent.com/56033886/104708275-c8d4f600-571d-11eb-8d4e-ac438465ec19.png)
+
+Para comprobar si se ha solucionado el problema, se ejecutarán los mismos pasos indicados en la incidencia y además se creará un test para probar que funciona correctamente.
+
+![image](https://user-images.githubusercontent.com/56033886/104708302-d1c5c780-571d-11eb-91b7-b979df2b509c.png)
+
+Para ejecutar los test, se utilizará el siguiente comando:
+
+`./manage.py test voting --exe`
+
+Una vez probado que funciona correctamente subimos nuestros cambios con los siguientes comandos:
+`git add . 
+git commit -m “fix: Solucionado edición de una votación empezada”
+git push`
+
+A continuación crea una “pull request” con los cambios que ha realizado y moverá la incidencia de “In progress” a “Done”. Esta pull request deberá ser revisada por la persona indicada en la incidencia. Si todo está correcto, esta persona hace el merge a la rama develop y cerrará la incidencia, en caso contrario deberá mover la incidencia de nuevo a “In progress”. En este caso, todo está correcto por lo que se hace el merge a develop y se cierra la incidencia.
+
+![image](https://user-images.githubusercontent.com/56033886/104708333-dc805c80-571d-11eb-99b5-d97c08389f71.png)
+
+![image](https://user-images.githubusercontent.com/56033886/104708343-df7b4d00-571d-11eb-8734-c090a62c25d7.png)
 
 ## **Conclusión y trabajo futuro**
 Durante este trabajo lo primero a destacar es un uso eficaz de Git. En primer lugar, lo más destacable es lo eficaz del uso de git a través de consola en lugar de estar cambiando entre aplicaciones, por ejemplo, para cambiar de rama, arreglar un commit “--amend", “stagear” archivos, volver al último commit… En general, aunque al principio nos costase un poco más debido a estar acostumbrados a usar otras herramientas como github desktop, creemos que ganamos ágilidad haciendolo desde la consola.
