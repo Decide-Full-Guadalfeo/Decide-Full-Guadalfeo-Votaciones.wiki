@@ -38,7 +38,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### **1.2 Integración con otros equipos**
 Vamos a mencionar a todos los equipos con los cuales hemos realizado la integración y explicar de forma breve en que ha consistido la integración, en el apartado de Descripción del sistema se explica mas en profundidad:
  * [Decide-Full-Guadalfeo-Autentificacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion): Hemos realizado una petición para que los usuarios puedan seleccionar la candidatura a la que pertenecen.
- * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina): Han tenido tenido que modificar el modelo del voto para poder almacenar la información que las preguntas de las votaciones.
+ * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina): Han tenido tenido que modificar el modelo del voto para poder almacenar la información que las preguntas de las votaciones y se cambió la forma en la que se pasaban los datos encriptados al modificar las votaciones.
  * [Decide-Full-Guadalfeo-Visualizacion](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion): Nos pidieron datos nuevos, tuvimos que actualizar el archivo JSON que se pasa al módulo de "Postporc" con los datos solicitados. 
 
 ## **2. Descripción del sistema**
