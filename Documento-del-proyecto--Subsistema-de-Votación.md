@@ -10,10 +10,10 @@ Rellenar
 | **Miembros del equipo** | **Horas** | **Commits** | **LoC** | **Tests** | **Issues** | **Incremento** |
 | --------------------| ----- | ------ | --- | ----- | ------ | ---------- |
 | [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)  | 44 | 13 | 823 | 08 | 08 | Creación de la entidad Candidatura |
-| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | 56 | 35<sup>(1)</sup> | 889 | 07 | 12 | Realización del método do_postproc y actualización automática de candidaturas|
-| [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | 45 | 13<sup>(2)</sup> | 924 | 08 | 07 | Realización del método tally y adaptación API votaciones|
-| [García Cerrada, Javier](https://github.com/JavierGarCe)  | 53 | 19 | 1036 | 10<sup>(3)</sup> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
-| [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sup>(4)</sup> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
+| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | 56 | 35<sub>1</sub> | 889 | 07 | 12 | Realización del método do_postproc y actualización automática de candidaturas|
+| [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | 45 | 13<sub>2</sub> | 924 | 08 | 07 | Realización del método tally y adaptación API votaciones|
+| [García Cerrada, Javier](https://github.com/JavierGarCe)  | 53 | 19 | 1036 | 10<sub>3</sub> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
+| [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sub>4</sub> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 287 | 120 | 4840 | 48 | 55 | |
 
@@ -23,23 +23,23 @@ Rellenar
 
 ## **Descripción del sistema**
 
-El Sistema Decide es un sistema de voto electrónico con fin educativo orientado al mundo universitario, para facilitar las elecciones de delegados de los centros, los delegados de los distintos cursos y los candidatos a la delegación de alumnos.  Es un sistema básico de votación con voto secreto y seguro criptográficamente de punto a punto, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos.
+Decide es un sistema de votación electrónica cuyo fin es educativo orientado al mundo universitario, su uso está pensado para facilitar las elecciones de delegados de los centros, los delegados de  curso y los candidatos a la delegación de alumnos.  Es un sistema básico de votación cuyo voto es secreto y seguro criptográficamente, además es un sistema modular, es decir, está dividido en subsistemas llamados módulos.
 
-Es un sistema de software libre, cuyo código se puede encontrar en este repositorio https://github.com/wadobo/decide, este sistema aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web.
-Decide está compuesto por 8 módulos independientes, estos no dependen de un lenguaje de programación y están conectados mediante APIs. Como consecuencia del uso de APIs podemos distribuir la carga en diferentes máquinas y es más simple abordar una tarea concreta. 
+Es un sistema de software libre, cuyo código se puede encontrar en  https://github.com/wadobo/decide, este sistema aporta una implementación de referencia y permite su extensión en cualquier tecnología cumpliendo una API web.
+Decide está compuesto por 8 módulos independientes, estos no dependen de un lenguaje de programación concreto, y están conectados mediante APIs. Como consecuencia del uso de APIs permite la distribución de la carga en diferentes máquinas y por ende facilitar la realización de una tarea concreta. 
 
 ![Distribución de Decide](https://camo.githubusercontent.com/be57fd0bc7ac24c339a46857620168e278db3b975002022217298c1b7bdc91a6/68747470733a2f2f692e6962622e636f2f6d3633484b58642f436170747572612e706e67)
 
-En la ilustración de arriba podemos observar la distribución de decide. Vemos que se divide en 8 módulos conectados entre ellos.
+En la ilustración de arriba podemos observar la distribución de Decide. Vemos que se divide en 8 módulos o subsistemas conectados entre sí.
 Una vez visto de forma gráfica la distribución de los módulos que componen Decide, vamos a explicar la funcionalidad brevemente de cada uno de estos módulos que hemos visto en la imagen anterior:
-* **Authentication (Autentificación)**: Permite la identificación de los usuarios para poder acceder a la votación, y también el registro de los usuarios en caso de que sea necesario.
+* **Authentication (Autentificación)**: Permite la identificación de los usuarios para poder acceder a la votación, y también, si es necesario, el registro de los usuarios.
 * **Census (Censo)**: Se encarga de dar acceso, o no, a una votación a los usuarios del sistema.
-* **Booth (Cabina de votación)**: La función de este módulo es de cabina de votación en la que entrará el votante para emitir su voto.
-* **Voting (Votación):** Como hemos visto arriba en el esquema este es el módulo central, ya que todo o casi todo el flujo de información pasa por él, además es el subsistema del que nos ocupamos nosotros. Su funcionalidad principal es definir los tipos de votaciones, ya sea generales o primarias, las preguntas que hay en cada una de las votaciones, y la administración de las candidaturas.
-* **Mixnet (Recuento):** Este módulo se encarga de la parte criptográfica, es decir su función es la de garantizar la seguridad y la integridad de los datos cuando se hace el recuento de los votos, en resumen se encarga de desasociar los datos de los votantes de su voto.
-* **Store (Almacenamiento):** Se encarga de almacenar los votos cifrados de los votantes para garantizar su anonimato.
-* **Postproc (Post-procesado)**: Su función es la tratar los datos del recuento de votos y generar información útil para el usuario.
-* **Visualizer (Visualización):** Visualizador de datos, nos permite mostrar los resultados obtenidos de forma clara y sencilla.
+* **Booth (Cabina de votación)**: La función de este módulo es la de dar una representación visual al proceso de votación.
+* **Voting (Votación):** Como hemos visto arriba en el esquema este es el módulo central, ya que todos o casi todos los módulos están relacionados con él, además es el subsistema del que nos ocupamos nosotros. Su funcionalidad principal es la definición de los tipos de votaciones, ya sea generales o primarias, las preguntas que hay en cada una de las votaciones, y la administración de las candidaturas.
+* **Mixnet (Recuento):** Este módulo se encarga de la parte criptográfica, es decir su función es la de garantizar la seguridad y el anonimato de los datos cuando se hace el recuento de los votos.
+* **Store (Almacenamiento):** La función de este módulo en concreto es la de almacenar los votos cifrados de los votantes para mantener su anonimato.
+* **Postproc (Post-procesado)**: Su función es la procesar los datos recibidos del recuento de votos y generar información coherente para el usuario.
+* **Visualizer (Visualización):** Este módulo se encarga de mostrar los resultados obtenidos del postprocesado de forma clara y sencilla.
 
 Cabe destacar que toda esta información sobre el sistema Decide ha sido obtenida de la siguiente [wiki](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md)
 
