@@ -44,6 +44,7 @@ Una vez visto de forma gráfica la distribución de los módulos que componen De
 Cabe destacar que toda esta información sobre el sistema Decide ha sido obtenida de la siguiente [wiki](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md)
 
 Una vez explicado de forma general cada uno de los diferentes módulos que componen Decide, pasamos a enumerar y explicar los diferentes cambios e incrementos de funcionalidad implementados en “Votación”, como se ha mencionado anteriormente, nuestro módulo:
+
 _Nota: destacar que todos estos cambios que se van a enumerar están sujetos a nuestra interpretación del [Pliego de condiciones](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_20-21) por lo cual algunos no son 100% fieles a él._
 * **Creación de la entidad Candidatura:** para cumplir con nuestra interpretación del pliego de condiciones hemos creado una nueva entidad, llamada Candidatura. Se han implementado las operaciones de create, update y delete. Estas operaciones se encuentran el panel de administración, en concreto en el apartado de “Voting”. Los usuarios que pertenezca a una candidatura deben incluirse en ella cuando realicen el registro.
 Las candidaturas inicialmente se crean vacías por el administrador del sistema, y lo usuarios que se van registrando son los que deben seleccionar en el registro si pertenece a una candidatura y automáticamente se incluye en ella al finalizar el registro.
