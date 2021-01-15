@@ -10,7 +10,7 @@ Rellenar
 | **Miembros del equipo** | **Horas** | **Commits** | **LoC** | **Tests** | **Issues** | **Incremento** |
 | --------------------| ----- | ------ | --- | ----- | ------ | ---------- |
 | [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)  | 44 | 13 | 823 | 08 | 08 | Creación de la entidad Candidatura |
-| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | 56 | 35<sub>1</sub> | 889 | 07 | 12 | Realización del método do_postproc y actualización automática de candidaturas|
+| [Fernández Fernández, Juan](https://github.com/juaferfer11)  | 60 | 35<sub>1</sub> | 900 | 07 | 13 | Realización del método do_postproc y actualización automática de candidaturas|
 | [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | 45 | 13<sub>2</sub> | 924 | 08 | 07 | Realización del método tally y adaptación API votaciones|
 | [García Cerrada, Javier](https://github.com/JavierGarCe)  | 53 | 19 | 1036 | 10<sub>3</sub> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
 | [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sub>4</sub> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
