@@ -17,6 +17,13 @@ Rellenar
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 287 | 120 | 4840 | 48 | 55 | |
 
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+
+ * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+ * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+ * Test: solo contar los test realizados por el equipo nuevos
+ * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+ * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### **Integración con otros equipos**
 Rellenar
