@@ -80,5 +80,5 @@
   * Acuerdo 2021-03-01: 
 
 
-(Las actas reuniones realizadas con el resto de grupos con los cuales nos hemos integrado se encuentran en la wiki del repositorio Decide-Full-Guadalfeo-General, puede encontrarlas en el siguiente enlace: [Actas Reuniones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General/wiki/Diario-del-equipo))
+(Las actas de reuniones realizadas con el resto de grupos, con los cuales nos hemos integrado, se encuentran en la wiki del repositorio Decide-Full-Guadalfeo-General, puede encontrarlas en el siguiente enlace: [Actas Reuniones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General/wiki/Diario-del-equipo))
 
