@@ -5,7 +5,7 @@
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
-# Miembros del grupo (en orden alfabético según apellido):
+# Miembros del grupo:
 * [Carvajal Moreno, Pedro Pablo](https://github.com/pedcarmor)
 * [Fernández Fernández, Juan](https://github.com/juaferfer11)
 * [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)
@@ -20,7 +20,6 @@
 * Total de tiempo empleado en reuniones virtuales: 7
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
 * Fecha: 01/11/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
