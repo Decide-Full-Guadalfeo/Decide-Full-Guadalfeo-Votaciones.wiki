@@ -2,7 +2,7 @@
 ***
 
 ## **1.Resumen ejecutivo**
-La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide, el cual es un sistema con fines educativos para realización de votaciones online. El proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos cómo realizar una buena gestión de incidencias y de código fuente.
+La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide y la integración contin, el cual es un sistema con fines educativos para realización de votaciones online. El proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos cómo realizar una buena gestión de incidencias y de código fuente.
 
 En concreto nosotros hemos desarrollado uno de los subsistemas que forma el sistema Decide, de los cuales se habla más adelante en la sección Descripción del Sistema, en nuestro caso ese subsistema es Votaciones. Los cambios que se han implementados son interpretación nuestra del Pliego de Condiciones, dichos cambios se explican en profundidad en la sección Descripción del sistema al igual que la explicación de los diferentes módulos de Decide. Algunos cambios que se han realizado es la creación de dos tipos de votaciones diferentes, primarias y generales, entre otros, así como la creación de una API para poder crear dichas votaciones. 
 
@@ -17,7 +17,7 @@ Otro punto que destacar son las tecnologías que hemos utilizado para desarrolla
 | [Ganfornina Triguero, Estefanía](https://github.com/estefaniagan)  | 45 | 13<sub>2</sub> | 924 | 08 | 07 | Realización del método tally y adaptación API votaciones|
 | [García Cerrada, Javier](https://github.com/JavierGarCe)  | 53 | 19 | 1036 | 10<sub>3</sub> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
 | [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sub>4</sub> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
-| [Romero Rioja, Fernando](https://github.com/ferromrio)  | 43 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
+| [Romero Rioja, Fernando](https://github.com/ferromrio)  | 45 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
 | **TOTAL**  | 291 | 121 | 4851 | 48 | 56 | |
 
 **_NOTAS ACLARATORIAS_:**
