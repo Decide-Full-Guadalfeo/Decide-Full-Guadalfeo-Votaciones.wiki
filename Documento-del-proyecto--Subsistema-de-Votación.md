@@ -29,7 +29,7 @@ Este sistema lo componen 8 módulos independientes como se ha mencionado antes, 
 
 ![Distribución de Decide](https://camo.githubusercontent.com/be57fd0bc7ac24c339a46857620168e278db3b975002022217298c1b7bdc91a6/68747470733a2f2f692e6962622e636f2f6d3633484b58642f436170747572612e706e67)
 
-En la ilustración de arriba podemos observar la distribución de Decide. Vemos que se divide en 8 módulos o subsistemas conectados entre sí.
+En la ilustración de arriba podemos observar la distribución de Decide, observamos que se divide en 8 módulos o subsistemas conectados entre sí, como se ha dicho anteriormente en este documento, dicha conexión entre módulos se realiza mediante APIs.
 Una vez visto de forma gráfica la distribución de los módulos que componen Decide, vamos a explicar la funcionalidad brevemente de cada uno de estos módulos que hemos visto en la imagen anterior:
 * **Authentication (Autentificación)**: Permite la identificación de los usuarios para poder acceder a la votación, y también, si es necesario, el registro de los usuarios.
 * **Census (Censo)**: Se encarga de dar acceso, o no, a una votación a los usuarios del sistema.
