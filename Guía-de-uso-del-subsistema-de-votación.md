@@ -1,5 +1,6 @@
 Configurar y ejecutar el proyecto
 ---------------------------------
+**Para correr el proyecto en local debemos poner en el fichero seetings.py el modo debug con: `DEBUG = True`**
 
 Para configurar el proyecto, podremos crearnos un fichero local_settings.py basado en el
 local_settings.example.py, donde podremos configurar la ruta de nuestras apps o escoger que módulos
