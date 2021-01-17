@@ -21,7 +21,7 @@
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
 * Fecha: 01/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-01-01: Realización del acta fundacional del equipo
   * Acuerdo 2020-01-02: Aclaración de las normas con las que se regirá el grupo
@@ -29,46 +29,46 @@
   * Acuerdo 2020-01-04: Planificación para el milestone M1 y discusión sobre la interpretación el Pliego de Condiciones
 ## ACTA 2020-02
 * Fecha: 04/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-02-01: Discusión sobre los cambios a realizar en Decide-Votaciones
 ## ACTA 2020-03
 * Fecha: 14/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-03-01: Discusión sobre las política de ramas, mensajes de commit y pull-requests
   * Acuerdo 2020-03-02: Reparto de tareas relativas a la configuración del repositorio
 ## ACTA 2020-04
 * Fecha: 25/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-04-01: Discusión sobre la implementación de los cambios propuestos para el módulo Votaciones
 ## ACTA 2020-05
 * Fecha: 25/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-05-01: Discusión sobre la implementación de los cambios propuestos para el módulo Votaciones
   * Acuerdo 2020-05-02: Reparto de las tareas para el milestone M2
 ## ACTA 2020-06
 * Fecha: 29/12/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-06-01: Revisión de las tareas asignadas para el M2
   * Acuerdo 2020-06-02: Reparto de tareas referentes a la wiki del repositorio
 ## ACTA 2021-01
 * Fecha: 05/01/2021
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2021-01-01: Última revision de las tareas para el M2
   * Acuerdo 2021-01-02: Preparación de la defensa del M2
 ## ACTA 2021-02
 * Fecha: 06/01/2021
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2021-02-01: Resolución de diversos problemas de ultima hora.
 ## ACTA 2021-03
 * Fecha: 15/01/2021
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2021-03-01: Revisión general del proyecto
   * Acuerdo 2021-03-02: Preparación de la defensa del milestone M3
