@@ -18,7 +18,7 @@ Otro punto que destacar son las tecnologías que hemos utilizado para desarrolla
 | [García Cerrada, Javier](https://github.com/JavierGarCe)  | 58 | 19 | 1036 | 10<sub>3</sub> | 10 | Automatización votación general, actualización clase Voting y creación API votación general|
 | [Perejón Barrios, Francisco José](https://github.com/fraperbar)  | 46 | 25<sub>4</sub> | 692 | 07 | 09 | Automación votación primaria y creación de APIs de candidatura y votación primaria|
 | [Romero Rioja, Fernando](https://github.com/ferromrio)  | 44 | 15 | 476 | 08 | 09 | Automatización votación general y actualización de la clase Voting|
-| **TOTAL**  | 294 | 124 | 4908<sub>5</sub> | 48 | 60 | |
+| **TOTAL**  | 299<sub>6</sub> | 124 | 4908<sub>5</sub> | 48 | 60 | |
 
 **_NOTAS ACLARATORIAS_:**
 
@@ -27,6 +27,7 @@ Otro punto que destacar son las tecnologías que hemos utilizado para desarrolla
   * 3: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
   * 4: Al igual que en el caso de la _nota aclaratoria 1_ el número de commits es tan elevado debido a la solución de los errores de las builds en Travis
   * 5: El número de lineas de codigo se ha obtenido de este enlace ([Enlace contributors](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/graphs/contributors)) excepto el compañero Juan Fernández Fernández, que debido a un fallo ha hecho un recuento a mano  
+  * 6: Las horas se han obtenido con clockify, se puede ver el informe [aquí](https://uses0-my.sharepoint.com/:b:/g/personal/javgarcer_alum_us_es/EQY6XeGYYXxGkJSsgquFT24BIlH9hTraj8Xy8x6fHMW7Jg?e=56ZPb3).
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
