@@ -72,7 +72,12 @@
 * Acuerdos tomados:
   * Acuerdo 2021-03-01: Revisión general del proyecto
   * Acuerdo 2021-03-02: Preparación de la defensa del milestone M3
-
+## ACTA 2021-04
+* Fecha: 16/01/2021
+* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornina Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
+* Acuerdos tomados:
+  * Acuerdo 2021-04-01: Revisión de los video grabados para el M3
+  * Acuerdo 2021-04-02: Preparación del cambio propuesto para el M3
 
 (Las actas de reuniones realizadas con el resto de grupos, con los cuales nos hemos integrado, se encuentran en la wiki del repositorio Decide-Full-Guadalfeo-General, puede encontrarlas en el siguiente enlace: [Actas Reuniones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General/wiki/Diario-del-equipo))
 
