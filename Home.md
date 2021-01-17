@@ -17,4 +17,6 @@
   * [Módulo votación desplegado](http://guadalfeo-votaciones-prod.herokuapp.com/admin)
        * Usuario administrador: root
        * Contraseña: complexpassword
-  * Decide-Guadalfeo desplegado
+  * [Decide-Guadalfeo desplegado](https://decide-guadalfeo.herokuapp.com/)
+       * Usuario administrador: admin
+       * Contraseña: complexpassword
