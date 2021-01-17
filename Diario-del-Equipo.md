@@ -13,9 +13,9 @@
 * [Perejón Barrios, Francisco José](https://github.com/fraperbar)
 * [Romero Rioja, Fernando](https://github.com/ferromrio)
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 10
+* Total de reuniones: 9
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 10
+* Total de reuniones virtuales: 9
 * Total de tiempo empleado en reuniones presenciales: 0
 * Total de tiempo empleado en reuniones virtuales: 7
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
@@ -39,28 +39,22 @@
   * Acuerdo 2020-03-01: Discusión sobre las política de ramas, mensajes de commit y pull-requests
   * Acuerdo 2020-03-02: Reparto de tareas relativas a la configuración del repositorio
 ## ACTA 2020-04
-* Fecha: 14/11/2020
+* Fecha: 25/11/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
-  * Acuerdo 2020-04-01: Discusión sobre las política de ramas, mensajes de commit y pull-requests
-  * Acuerdo 2020-04-02: Reparto de tareas relativas a la configuración del repositorio
+  * Acuerdo 2020-04-01: Discusión sobre la implementación de los cambios propuestos para el módulo Votaciones
 ## ACTA 2020-05
 * Fecha: 25/11/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
   * Acuerdo 2020-05-01: Discusión sobre la implementación de los cambios propuestos para el módulo Votaciones
+  * Acuerdo 2020-05-02: Reparto de las tareas para el milestone M2
 ## ACTA 2020-06
-* Fecha: 25/11/2020
-* Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
-* Acuerdos tomados:
-  * Acuerdo 2020-06-01: Discusión sobre la implementación de los cambios propuestos para el módulo Votaciones
-  * Acuerdo 2020-06-02: Reparto de las tareas para el milestone M2
-## ACTA 2020-07
 * Fecha: 29/12/2020
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
 * Acuerdos tomados:
-  * Acuerdo 2020-07-01: Revisión de las tareas asignadas para el M2
-  * Acuerdo 2020-07-02: Reparto de tareas referentes a la wiki del repositorio
+  * Acuerdo 2020-06-01: Revisión de las tareas asignadas para el M2
+  * Acuerdo 2020-06-02: Reparto de tareas referentes a la wiki del repositorio
 ## ACTA 2021-01
 * Fecha: 05/01/2021
 * Asistentes: Pedro Pablo Carvajal Moreno, Juan Fernández Fernández, Estefanía Ganfornia Triguero, Javier García Cerrada, Francisco José Perejón Barrios y Fernando Romero Rioja
