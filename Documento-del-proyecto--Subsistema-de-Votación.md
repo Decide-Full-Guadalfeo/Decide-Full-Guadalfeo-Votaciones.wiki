@@ -26,7 +26,7 @@ Otro punto que destacar son las tecnologías que hemos utilizado para desarrolla
   * 2: Se han contabilizado los commits de [Estefaniagantri](https://github.com/Estefaniagantri) al miembro Estefania Ganfornia Triguero ([estefaniagan](https://github.com/estefaniagan)) debido a que realizó esos commits pero con diferente cuenta a la asociada al proyecto.
   * 3: La suma del número de test es 7, pero se le ha añadido los 3 caminos para los test de cargas que ha realizado
   * 4: Al igual que en el caso de la _nota aclaratoria 1_ el número de commits es tan elevado debido a la solución de los errores de las builds en Travis
-  * 5: El número de lineas de codigo se ha obtenido de este enlace ([Enlace contributors](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/graphs/contributors)) excepto el compañero Juan Fernández Fernández, que debido a un fallo ha hecho un recuento a mano  
+  * 5: El número de lineas de codigo se ha obtenido de este enlace ([Enlace contributors](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones/graphs/contributors)) excepto el compañero Juan Fernández Fernández, que debido a un fallo obtuvo el dato de días anteriores y a eso le añadió a mano el resto de líneas.  
   * 6: Las horas se han obtenido con clockify, se puede ver el informe [aquí](https://uses0-my.sharepoint.com/:b:/g/personal/javgarcer_alum_us_es/EQY6XeGYYXxGkJSsgquFT24BIlH9hTraj8Xy8x6fHMW7Jg?e=56ZPb3).
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
